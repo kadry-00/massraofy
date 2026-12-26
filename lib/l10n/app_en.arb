@@ -89,5 +89,15 @@
   "cancel": "Cancel",
   "transactionDeleted": "Transaction deleted successfully",
   "noMatchingTransactions": "No matching transactions",
-  "noMatchingSubtitle": "Try a different search term or clear the active filter."
+  "noMatchingSubtitle": "Try a different search term or clear the active filter.",
+  "analyticsTitle": "Analytics",
+  "monthlySpending": "Monthly Spending",
+  "monthlyExpenseBreakdown": "Monthly Expense Breakdown",
+  "total": "Total",
+  "spendingTrend": "Spending Trend",
+  "weekly": "Weekly",
+  "monthly": "Monthly",
+  "highestSpendingCategories": "Highest Spending Categories",
+  "smartSavingTip": "Smart Saving Tip",
+  "noAnalyticsYet": "Add transactions to unlock your spending charts and saving tips."
 }

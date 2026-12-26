@@ -541,6 +541,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Try a different search term or clear the active filter.'**
   String get noMatchingSubtitle;
+
+  /// No description provided for @analyticsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Analytics'**
+  String get analyticsTitle;
+
+  /// No description provided for @monthlySpending.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Spending'**
+  String get monthlySpending;
+
+  /// No description provided for @monthlyExpenseBreakdown.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Expense Breakdown'**
+  String get monthlyExpenseBreakdown;
+
+  /// No description provided for @total.
+  ///
+  /// In en, this message translates to:
+  /// **'Total'**
+  String get total;
+
+  /// No description provided for @spendingTrend.
+  ///
+  /// In en, this message translates to:
+  /// **'Spending Trend'**
+  String get spendingTrend;
+
+  /// No description provided for @weekly.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly'**
+  String get weekly;
+
+  /// No description provided for @monthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly'**
+  String get monthly;
+
+  /// No description provided for @highestSpendingCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Highest Spending Categories'**
+  String get highestSpendingCategories;
+
+  /// No description provided for @smartSavingTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Smart Saving Tip'**
+  String get smartSavingTip;
+
+  /// No description provided for @noAnalyticsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Add transactions to unlock your spending charts and saving tips.'**
+  String get noAnalyticsYet;
 }
 
 class _AppLocalizationsDelegate

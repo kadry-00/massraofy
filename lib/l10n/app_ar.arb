@@ -73,5 +73,15 @@
   "cancel": "إلغاء",
   "transactionDeleted": "تم حذف المعاملة بنجاح",
   "noMatchingTransactions": "لا توجد نتائج مطابقة",
-  "noMatchingSubtitle": "جرّب كلمة بحث أخرى أو امسح الفلتر النشط."
+  "noMatchingSubtitle": "جرّب كلمة بحث أخرى أو امسح الفلتر النشط.",
+  "analyticsTitle": "التحليلات",
+  "monthlySpending": "الإنفاق الشهري",
+  "monthlyExpenseBreakdown": "توزيع المصاريف الشهرية",
+  "total": "الإجمالي",
+  "spendingTrend": "اتجاه الإنفاق",
+  "weekly": "أسبوعي",
+  "monthly": "شهري",
+  "highestSpendingCategories": "أعلى الفئات إنفاقاً",
+  "smartSavingTip": "نصيحة ذكية للتوفير",
+  "noAnalyticsYet": "أضف معاملات لعرض رسومك البيانية ونصائح التوفير."
 }

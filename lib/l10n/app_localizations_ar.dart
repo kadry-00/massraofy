@@ -242,4 +242,35 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get noMatchingSubtitle => 'جرّب كلمة بحث أخرى أو امسح الفلتر النشط.';
+
+  @override
+  String get analyticsTitle => 'التحليلات';
+
+  @override
+  String get monthlySpending => 'الإنفاق الشهري';
+
+  @override
+  String get monthlyExpenseBreakdown => 'توزيع المصاريف الشهرية';
+
+  @override
+  String get total => 'الإجمالي';
+
+  @override
+  String get spendingTrend => 'اتجاه الإنفاق';
+
+  @override
+  String get weekly => 'أسبوعي';
+
+  @override
+  String get monthly => 'شهري';
+
+  @override
+  String get highestSpendingCategories => 'أعلى الفئات إنفاقاً';
+
+  @override
+  String get smartSavingTip => 'نصيحة ذكية للتوفير';
+
+  @override
+  String get noAnalyticsYet =>
+      'أضف معاملات لعرض رسومك البيانية ونصائح التوفير.';
 }

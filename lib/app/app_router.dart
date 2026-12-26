@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/constants/app_constants.dart';
+import '../features/analytics/presentation/pages/analytics_page.dart';
 import '../features/dashboard/presentation/pages/dashboard_page.dart';
 import '../features/onboarding/presentation/pages/onboarding_page.dart';
 import '../features/splash/presentation/pages/splash_page.dart';
@@ -34,6 +35,7 @@ abstract final class AppRouter {
         ),
       transactionHistory =>
         _fadeRoute(const TransactionHistoryPage(), routeSettings),
+      analytics => _fadeRoute(const AnalyticsPage(), routeSettings),
       _ => _fadeRoute(
           const _PhasePlaceholderScreen(title: AppConstants.appName),
           routeSettings,

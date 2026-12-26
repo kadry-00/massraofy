@@ -243,4 +243,35 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get noMatchingSubtitle =>
       'Try a different search term or clear the active filter.';
+
+  @override
+  String get analyticsTitle => 'Analytics';
+
+  @override
+  String get monthlySpending => 'Monthly Spending';
+
+  @override
+  String get monthlyExpenseBreakdown => 'Monthly Expense Breakdown';
+
+  @override
+  String get total => 'Total';
+
+  @override
+  String get spendingTrend => 'Spending Trend';
+
+  @override
+  String get weekly => 'Weekly';
+
+  @override
+  String get monthly => 'Monthly';
+
+  @override
+  String get highestSpendingCategories => 'Highest Spending Categories';
+
+  @override
+  String get smartSavingTip => 'Smart Saving Tip';
+
+  @override
+  String get noAnalyticsYet =>
+      'Add transactions to unlock your spending charts and saving tips.';
 }

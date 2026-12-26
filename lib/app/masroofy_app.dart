@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 
 import '../core/constants/app_constants.dart';
 import '../core/di/service_locator.dart';
@@ -8,6 +9,7 @@ import '../core/localization/locale_state.dart';
 import '../core/theme/app_theme.dart';
 import '../core/theme/theme_cubit.dart';
 import '../core/theme/theme_state.dart';
+import '../l10n/app_localizations.dart';
 import 'app_router.dart';
 
 /// Root widget configuring dependency-injected Cubits, theme, locale, and routes.
@@ -33,7 +35,13 @@ class MasroofyApp extends StatelessWidget {
                 themeMode: themeState.themeMode,
                 locale: localeState.locale,
                 supportedLocales: const [Locale('en'), Locale('ar')],
-                initialRoute: AppRouter.splash,
+                localizationsDelegates: const [
+                  AppLocalizations.delegate,
+                  GlobalMaterialLocalizations.delegate,
+                  GlobalWidgetsLocalizations.delegate,
+                  GlobalCupertinoLocalizations.delegate,
+                ],
+                initialRoute: AppRouter.onboarding,
                 onGenerateRoute: AppRouter.onGenerateRoute,
               );
             },

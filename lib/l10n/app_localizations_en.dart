@@ -301,4 +301,67 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get noSuggestionsSubtitle =>
       'Record a few expenses and Masroofy will learn your frequent items locally.';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get offlinePrivateTitle => '100% Offline & Private';
+
+  @override
+  String get offlinePrivateSubtitle =>
+      'All financial data is stored locally on this device. No account required.';
+
+  @override
+  String get preferences => 'Preferences';
+
+  @override
+  String get darkMode => 'Dark Mode';
+
+  @override
+  String get darkModeSubtitle => 'Switch between Light and Dark theme';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get languageSubtitle => 'English (LTR) / Arabic (RTL)';
+
+  @override
+  String get languageEnglish => 'English';
+
+  @override
+  String get languageArabic => 'العربية';
+
+  @override
+  String get currency => 'Currency';
+
+  @override
+  String get currencySubtitle => 'Egyptian Pound (Default)';
+
+  @override
+  String get notifications => 'Notifications';
+
+  @override
+  String get dailyReminder => 'Daily Reminder';
+
+  @override
+  String get dailyReminderSubtitle => 'Active • Every day at 10:00 PM';
+
+  @override
+  String get backupAndRestore => 'Backup & Restore';
+
+  @override
+  String get backupDescription =>
+      'Export a local backup file to your phone storage or restore from an existing backup.';
+
+  @override
+  String get backup => 'Backup';
+
+  @override
+  String get restore => 'Restore';
+
+  @override
+  String get backupComingSoon =>
+      'Local JSON backup will be connected in the database phase.';
 }

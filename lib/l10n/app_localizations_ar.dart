@@ -300,4 +300,67 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get noSuggestionsSubtitle =>
       'سجّل بعض المصاريف وسيتعلم مصروفي بنودك المتكررة محلياً.';
+
+  @override
+  String get settingsTitle => 'الإعدادات';
+
+  @override
+  String get offlinePrivateTitle => 'أوفلاين وخاص 100%';
+
+  @override
+  String get offlinePrivateSubtitle =>
+      'كل بياناتك المالية محفوظة محلياً على جهازك فقط. لا يلزم حساب.';
+
+  @override
+  String get preferences => 'التفضيلات';
+
+  @override
+  String get darkMode => 'الوضع الداكن';
+
+  @override
+  String get darkModeSubtitle => 'التبديل بين الوضع الفاتح والداكن';
+
+  @override
+  String get language => 'اللغة';
+
+  @override
+  String get languageSubtitle => 'الإنجليزية (LTR) / العربية (RTL)';
+
+  @override
+  String get languageEnglish => 'English';
+
+  @override
+  String get languageArabic => 'العربية';
+
+  @override
+  String get currency => 'العملة';
+
+  @override
+  String get currencySubtitle => 'الجنيه المصري (الافتراضي)';
+
+  @override
+  String get notifications => 'الإشعارات';
+
+  @override
+  String get dailyReminder => 'التذكير اليومي';
+
+  @override
+  String get dailyReminderSubtitle => 'مفعّل • يومياً الساعة 10:00 مساءً';
+
+  @override
+  String get backupAndRestore => 'النسخ الاحتياطي والاستعادة';
+
+  @override
+  String get backupDescription =>
+      'صدّر نسخة احتياطية محلية إلى هاتفك أو استعد من نسخة سابقة.';
+
+  @override
+  String get backup => 'نسخ احتياطي';
+
+  @override
+  String get restore => 'استعادة';
+
+  @override
+  String get backupComingSoon =>
+      'سيتم ربط النسخ الاحتياطي المحلي في مرحلة قاعدة البيانات.';
 }

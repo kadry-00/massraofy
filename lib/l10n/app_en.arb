@@ -17,5 +17,41 @@
   "onboardingStep3Subtitle": "All your data stays on your device with optional daily reminders at 10:00 PM.",
   "offlineReady": "Offline Ready",
   "splashTagline": "Track daily expenses, manage EGP balance,\nand stay in control.",
-  "loadingLocalVault": "Loading local vault..."
+  "loadingLocalVault": "Loading local vault...",
+  "goodMorning": "Good morning",
+  "goodAfternoon": "Good afternoon",
+  "goodEvening": "Good evening",
+  "quickAdd": "Quick Add",
+  "availableBalance": "Available Balance",
+  "offline": "Offline",
+  "income": "Income",
+  "expenses": "Expenses",
+  "addExpense": "Add Expense",
+  "addIncome": "Add Income",
+  "monthlySpendingProgress": "Monthly Spending Progress",
+  "spentOfBudget": "{spent} of {budget}",
+  "@spentOfBudget": {
+    "placeholders": {
+      "spent": {"type": "String"},
+      "budget": {"type": "String"}
+    }
+  },
+  "amountLeft": "{amount} left",
+  "@amountLeft": {
+    "placeholders": {
+      "amount": {"type": "String"}
+    }
+  },
+  "recentTransactions": "Recent Transactions",
+  "seeAll": "See all",
+  "noTransactionsYet": "No transactions yet",
+  "noTransactionsSubtitle": "Tap Add Expense or Add Income to start tracking your budget.",
+  "navHome": "Home",
+  "navHistory": "History",
+  "navAnalytics": "Analytics",
+  "navSettings": "Settings",
+  "currencyEgp": "EGP",
+  "catGroceries": "Groceries",
+  "catFood": "Food",
+  "catTransport": "Transport"
 }

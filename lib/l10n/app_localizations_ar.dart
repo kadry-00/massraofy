@@ -66,4 +66,84 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get loadingLocalVault => 'جاري تحميل بياناتك المحلية...';
+
+  @override
+  String get goodMorning => 'صباح الخير';
+
+  @override
+  String get goodAfternoon => 'مساء الخير';
+
+  @override
+  String get goodEvening => 'مساء النور';
+
+  @override
+  String get quickAdd => 'إضافة سريعة';
+
+  @override
+  String get availableBalance => 'الرصيد المتاح';
+
+  @override
+  String get offline => 'أوفلاين';
+
+  @override
+  String get income => 'الدخل';
+
+  @override
+  String get expenses => 'المصاريف';
+
+  @override
+  String get addExpense => 'إضافة مصروف';
+
+  @override
+  String get addIncome => 'إضافة دخل';
+
+  @override
+  String get monthlySpendingProgress => 'تقدم الإنفاق الشهري';
+
+  @override
+  String spentOfBudget(String spent, String budget) {
+    return '$spent من $budget';
+  }
+
+  @override
+  String amountLeft(String amount) {
+    return 'متبقي $amount';
+  }
+
+  @override
+  String get recentTransactions => 'أحدث المعاملات';
+
+  @override
+  String get seeAll => 'عرض الكل';
+
+  @override
+  String get noTransactionsYet => 'لا توجد معاملات بعد';
+
+  @override
+  String get noTransactionsSubtitle =>
+      'اضغط على إضافة مصروف أو دخل لبدء تتبع ميزانيتك.';
+
+  @override
+  String get navHome => 'الرئيسية';
+
+  @override
+  String get navHistory => 'السجل';
+
+  @override
+  String get navAnalytics => 'التحليلات';
+
+  @override
+  String get navSettings => 'الإعدادات';
+
+  @override
+  String get currencyEgp => 'ج.م';
+
+  @override
+  String get catGroceries => 'بقالة';
+
+  @override
+  String get catFood => 'طعام';
+
+  @override
+  String get catTransport => 'مواصلات';
 }

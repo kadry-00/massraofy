@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'package:masroofy/app/app_router.dart';
 import 'package:masroofy/app/masroofy_app.dart';
+import 'package:masroofy/core/constants/app_constants.dart';
 import 'package:masroofy/core/di/service_locator.dart';
 
 void main() {
@@ -30,7 +32,33 @@ void main() {
     expect(find.text('Coffee • EGP 85'), findsOneWidget);
   });
 
-  testWidgets('Language toggle switches Splash and Onboarding to Arabic RTL', (
+  testWidgets('Dashboard renders core Figma sections when onboarding is done', (
+    WidgetTester tester,
+  ) async {
+    await sl.reset();
+    SharedPreferences.setMockInitialValues({
+      AppConstants.keyOnboardingDone: true,
+    });
+    await initServiceLocator();
+
+    await tester.pumpWidget(const MasroofyApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Get Started'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Available Balance'), findsOneWidget);
+    expect(find.text('Monthly Spending Progress'), findsOneWidget);
+    expect(find.text('Recent Transactions'), findsOneWidget);
+    expect(find.text('Add Expense'), findsWidgets);
+    expect(find.text('Add Income'), findsOneWidget);
+    expect(find.text('Home'), findsOneWidget);
+    expect(find.text('History'), findsOneWidget);
+    expect(find.text('Analytics'), findsOneWidget);
+    expect(find.text('Settings'), findsOneWidget);
+  });
+
+  testWidgets('Language toggle switches Splash to Arabic RTL', (
     WidgetTester tester,
   ) async {
     await tester.pumpWidget(const MasroofyApp());
@@ -46,5 +74,6 @@ void main() {
       tester.element(find.text('مصروفي')),
     );
     expect(direction, TextDirection.rtl);
+    expect(AppRouter.dashboard, '/dashboard');
   });
 }

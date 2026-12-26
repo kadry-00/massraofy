@@ -66,4 +66,84 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get loadingLocalVault => 'Loading local vault...';
+
+  @override
+  String get goodMorning => 'Good morning';
+
+  @override
+  String get goodAfternoon => 'Good afternoon';
+
+  @override
+  String get goodEvening => 'Good evening';
+
+  @override
+  String get quickAdd => 'Quick Add';
+
+  @override
+  String get availableBalance => 'Available Balance';
+
+  @override
+  String get offline => 'Offline';
+
+  @override
+  String get income => 'Income';
+
+  @override
+  String get expenses => 'Expenses';
+
+  @override
+  String get addExpense => 'Add Expense';
+
+  @override
+  String get addIncome => 'Add Income';
+
+  @override
+  String get monthlySpendingProgress => 'Monthly Spending Progress';
+
+  @override
+  String spentOfBudget(String spent, String budget) {
+    return '$spent of $budget';
+  }
+
+  @override
+  String amountLeft(String amount) {
+    return '$amount left';
+  }
+
+  @override
+  String get recentTransactions => 'Recent Transactions';
+
+  @override
+  String get seeAll => 'See all';
+
+  @override
+  String get noTransactionsYet => 'No transactions yet';
+
+  @override
+  String get noTransactionsSubtitle =>
+      'Tap Add Expense or Add Income to start tracking your budget.';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navHistory => 'History';
+
+  @override
+  String get navAnalytics => 'Analytics';
+
+  @override
+  String get navSettings => 'Settings';
+
+  @override
+  String get currencyEgp => 'EGP';
+
+  @override
+  String get catGroceries => 'Groceries';
+
+  @override
+  String get catFood => 'Food';
+
+  @override
+  String get catTransport => 'Transport';
 }

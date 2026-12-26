@@ -1,0 +1,27 @@
+import 'package:get_it/get_it.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../localization/locale_cubit.dart';
+import '../theme/theme_cubit.dart';
+
+final GetIt sl = GetIt.instance;
+
+/// Initializes core singletons and Cubit factories for dependency injection.
+///
+/// Feature datasources, repositories, use cases, and Cubits will be registered
+/// here as each phase is implemented.
+Future<void> initServiceLocator() async {
+  final prefs = await SharedPreferences.getInstance();
+
+  if (!sl.isRegistered<SharedPreferences>()) {
+    sl.registerSingleton<SharedPreferences>(prefs);
+  }
+
+  if (!sl.isRegistered<ThemeCubit>()) {
+    sl.registerLazySingleton<ThemeCubit>(() => ThemeCubit(sl()));
+  }
+
+  if (!sl.isRegistered<LocaleCubit>()) {
+    sl.registerLazySingleton<LocaleCubit>(() => LocaleCubit(sl()));
+  }
+}

@@ -649,6 +649,126 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Record a few expenses and Masroofy will learn your frequent items locally.'**
   String get noSuggestionsSubtitle;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsTitle;
+
+  /// No description provided for @offlinePrivateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'100% Offline & Private'**
+  String get offlinePrivateTitle;
+
+  /// No description provided for @offlinePrivateSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All financial data is stored locally on this device. No account required.'**
+  String get offlinePrivateSubtitle;
+
+  /// No description provided for @preferences.
+  ///
+  /// In en, this message translates to:
+  /// **'Preferences'**
+  String get preferences;
+
+  /// No description provided for @darkMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark Mode'**
+  String get darkMode;
+
+  /// No description provided for @darkModeSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch between Light and Dark theme'**
+  String get darkModeSubtitle;
+
+  /// No description provided for @language.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get language;
+
+  /// No description provided for @languageSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'English (LTR) / Arabic (RTL)'**
+  String get languageSubtitle;
+
+  /// No description provided for @languageEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get languageEnglish;
+
+  /// No description provided for @languageArabic.
+  ///
+  /// In en, this message translates to:
+  /// **'العربية'**
+  String get languageArabic;
+
+  /// No description provided for @currency.
+  ///
+  /// In en, this message translates to:
+  /// **'Currency'**
+  String get currency;
+
+  /// No description provided for @currencySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Egyptian Pound (Default)'**
+  String get currencySubtitle;
+
+  /// No description provided for @notifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notifications;
+
+  /// No description provided for @dailyReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Reminder'**
+  String get dailyReminder;
+
+  /// No description provided for @dailyReminderSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Active • Every day at 10:00 PM'**
+  String get dailyReminderSubtitle;
+
+  /// No description provided for @backupAndRestore.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup & Restore'**
+  String get backupAndRestore;
+
+  /// No description provided for @backupDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Export a local backup file to your phone storage or restore from an existing backup.'**
+  String get backupDescription;
+
+  /// No description provided for @backup.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup'**
+  String get backup;
+
+  /// No description provided for @restore.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore'**
+  String get restore;
+
+  /// No description provided for @backupComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Local JSON backup will be connected in the database phase.'**
+  String get backupComingSoon;
 }
 
 class _AppLocalizationsDelegate

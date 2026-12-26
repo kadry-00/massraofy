@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../core/constants/app_constants.dart';
+import '../features/dashboard/presentation/pages/dashboard_page.dart';
 import '../features/onboarding/presentation/pages/onboarding_page.dart';
 import '../features/splash/presentation/pages/splash_page.dart';
 
@@ -21,12 +22,9 @@ abstract final class AppRouter {
     return switch (routeSettings.name) {
       splash => _fadeRoute(const SplashPage(), routeSettings),
       onboarding => _fadeRoute(const OnboardingPage(), routeSettings),
-      dashboard => _fadeRoute(
-          const _PhasePlaceholderScreen(title: AppConstants.appName),
-          routeSettings,
-        ),
+      dashboard => _fadeRoute(const DashboardPage(), routeSettings),
       _ => _fadeRoute(
-          const SplashPage(),
+          const _PhasePlaceholderScreen(title: AppConstants.appName),
           routeSettings,
         ),
     };

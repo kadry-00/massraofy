@@ -1,6 +1,7 @@
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../features/onboarding/presentation/cubit/onboarding_cubit.dart';
 import '../localization/locale_cubit.dart';
 import '../theme/theme_cubit.dart';
 
@@ -23,5 +24,9 @@ Future<void> initServiceLocator() async {
 
   if (!sl.isRegistered<LocaleCubit>()) {
     sl.registerLazySingleton<LocaleCubit>(() => LocaleCubit(sl()));
+  }
+
+  if (!sl.isRegistered<OnboardingCubit>()) {
+    sl.registerFactory<OnboardingCubit>(() => OnboardingCubit(sl()));
   }
 }

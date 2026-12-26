@@ -1,0 +1,18 @@
+{
+  "@@locale": "ar",
+  "appName": "مصروفي",
+  "languageToggle": "EN",
+  "skip": "تخطي",
+  "next": "التالي",
+  "getStarted": "ابدأ الآن",
+  "toggleThemeTooltip": "تبديل المظهر",
+  "onboardingStep1Badge": "قهوة • 85 ج.م",
+  "onboardingStep1Title": "سجّل مصاريفك في ثوانٍ",
+  "onboardingStep1Subtitle": "سجّل مصاريفك اليومية ودخلك المتغير بالجنيه مع اقتراحات ذكية بضغطة واحدة.",
+  "onboardingStep2Badge": "ملخص شهري",
+  "onboardingStep2Title": "افهم أنماط إنفاقك",
+  "onboardingStep2Subtitle": "تابع رسوم بيانية واضحة، وأعلى الفئات إنفاقاً، وقارن دخلك بمصاريفك.",
+  "onboardingStep3Badge": "أوفلاين وخاص 100%",
+  "onboardingStep3Title": "التزم بخطتك كل يوم",
+  "onboardingStep3Subtitle": "كل بياناتك محفوظة على جهازك فقط مع تذكير يومي اختياري الساعة 10 مساءً."
+}

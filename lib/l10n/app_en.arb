@@ -1,0 +1,18 @@
+{
+  "@@locale": "en",
+  "appName": "Masroofy",
+  "languageToggle": "عربي",
+  "skip": "Skip",
+  "next": "Next",
+  "getStarted": "Get Started",
+  "toggleThemeTooltip": "Toggle theme",
+  "onboardingStep1Badge": "Coffee • EGP 85",
+  "onboardingStep1Title": "Log Expenses in Seconds",
+  "onboardingStep1Subtitle": "Record daily spending and variable income in EGP with one-tap smart suggestions.",
+  "onboardingStep2Badge": "Monthly Overview",
+  "onboardingStep2Title": "Understand Your Spending",
+  "onboardingStep2Subtitle": "See clear monthly charts, top categories, and compare income against expenses.",
+  "onboardingStep3Badge": "100% Offline & Private",
+  "onboardingStep3Title": "Stay on Track Every Day",
+  "onboardingStep3Subtitle": "All your data stays on your device with optional daily reminders at 10:00 PM."
+}

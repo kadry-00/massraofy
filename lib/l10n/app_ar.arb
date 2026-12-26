@@ -111,5 +111,10 @@
   "backupDescription": "صدّر نسخة احتياطية محلية إلى هاتفك أو استعد من نسخة سابقة.",
   "backup": "نسخ احتياطي",
   "restore": "استعادة",
-  "backupComingSoon": "سيتم ربط النسخ الاحتياطي المحلي في مرحلة قاعدة البيانات."
+  "backupComingSoon": "سيتم ربط النسخ الاحتياطي المحلي في مرحلة قاعدة البيانات.",
+  "localAndroidNotification": "إشعار محلي على أندرويد",
+  "reminderTime": "وقت التذكير",
+  "notificationPreview": "معاينة الإشعار",
+  "reminderNotificationBody": "متنساش تسجل مصاريفك النهارده!",
+  "openAddExpense": "فتح إضافة مصروف"
 }

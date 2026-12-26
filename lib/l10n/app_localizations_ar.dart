@@ -363,4 +363,19 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get backupComingSoon =>
       'سيتم ربط النسخ الاحتياطي المحلي في مرحلة قاعدة البيانات.';
+
+  @override
+  String get localAndroidNotification => 'إشعار محلي على أندرويد';
+
+  @override
+  String get reminderTime => 'وقت التذكير';
+
+  @override
+  String get notificationPreview => 'معاينة الإشعار';
+
+  @override
+  String get reminderNotificationBody => 'متنساش تسجل مصاريفك النهارده!';
+
+  @override
+  String get openAddExpense => 'فتح إضافة مصروف';
 }

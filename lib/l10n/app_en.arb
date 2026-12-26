@@ -132,5 +132,10 @@
   "backupDescription": "Export a local backup file to your phone storage or restore from an existing backup.",
   "backup": "Backup",
   "restore": "Restore",
-  "backupComingSoon": "Local JSON backup will be connected in the database phase."
+  "backupComingSoon": "Local JSON backup will be connected in the database phase.",
+  "localAndroidNotification": "Local Android notification",
+  "reminderTime": "Reminder Time",
+  "notificationPreview": "Notification Preview",
+  "reminderNotificationBody": "Don't forget to record your expenses today!",
+  "openAddExpense": "Open Add Expense"
 }

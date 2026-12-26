@@ -364,4 +364,20 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get backupComingSoon =>
       'Local JSON backup will be connected in the database phase.';
+
+  @override
+  String get localAndroidNotification => 'Local Android notification';
+
+  @override
+  String get reminderTime => 'Reminder Time';
+
+  @override
+  String get notificationPreview => 'Notification Preview';
+
+  @override
+  String get reminderNotificationBody =>
+      'Don\'t forget to record your expenses today!';
+
+  @override
+  String get openAddExpense => 'Open Add Expense';
 }

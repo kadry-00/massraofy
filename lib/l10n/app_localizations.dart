@@ -769,6 +769,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Local JSON backup will be connected in the database phase.'**
   String get backupComingSoon;
+
+  /// No description provided for @localAndroidNotification.
+  ///
+  /// In en, this message translates to:
+  /// **'Local Android notification'**
+  String get localAndroidNotification;
+
+  /// No description provided for @reminderTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder Time'**
+  String get reminderTime;
+
+  /// No description provided for @notificationPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Notification Preview'**
+  String get notificationPreview;
+
+  /// No description provided for @reminderNotificationBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Don\'t forget to record your expenses today!'**
+  String get reminderNotificationBody;
+
+  /// No description provided for @openAddExpense.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Add Expense'**
+  String get openAddExpense;
 }
 
 class _AppLocalizationsDelegate

@@ -187,6 +187,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All your data stays on your device with optional daily reminders at 10:00 PM.'**
   String get onboardingStep3Subtitle;
+
+  /// No description provided for @offlineReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline Ready'**
+  String get offlineReady;
+
+  /// No description provided for @splashTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Track daily expenses, manage EGP balance,\nand stay in control.'**
+  String get splashTagline;
+
+  /// No description provided for @loadingLocalVault.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading local vault...'**
+  String get loadingLocalVault;
 }
 
 class _AppLocalizationsDelegate

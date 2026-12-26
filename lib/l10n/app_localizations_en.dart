@@ -56,4 +56,14 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get onboardingStep3Subtitle =>
       'All your data stays on your device with optional daily reminders at 10:00 PM.';
+
+  @override
+  String get offlineReady => 'Offline Ready';
+
+  @override
+  String get splashTagline =>
+      'Track daily expenses, manage EGP balance,\nand stay in control.';
+
+  @override
+  String get loadingLocalVault => 'Loading local vault...';
 }

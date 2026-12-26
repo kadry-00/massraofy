@@ -56,4 +56,14 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get onboardingStep3Subtitle =>
       'كل بياناتك محفوظة على جهازك فقط مع تذكير يومي اختياري الساعة 10 مساءً.';
+
+  @override
+  String get offlineReady => 'جاهز أوفلاين';
+
+  @override
+  String get splashTagline =>
+      'تابع مصاريفك اليومية وأدر رصيدك بالجنيه\nوابقَ دائماً متحكماً في ميزانيتك.';
+
+  @override
+  String get loadingLocalVault => 'جاري تحميل بياناتك المحلية...';
 }

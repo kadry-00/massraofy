@@ -1,0 +1,91 @@
+import 'package:flutter/material.dart';
+
+import '../core/constants/app_constants.dart';
+
+/// Centralized route names and transitions for Masroofy.
+abstract final class AppRouter {
+  static const String splash = '/';
+  static const String onboarding = '/onboarding';
+  static const String dashboard = '/dashboard';
+  static const String addTransaction = '/transactions/add';
+  static const String transactionHistory = '/transactions';
+  static const String analytics = '/analytics';
+  static const String suggestions = '/suggestions';
+  static const String settings = '/settings';
+  static const String reminders = '/reminders';
+  static const String backup = '/backup';
+
+  static Route<dynamic> onGenerateRoute(RouteSettings routeSettings) {
+    return switch (routeSettings.name) {
+      splash => _fadeRoute(
+          const _PhasePlaceholderScreen(title: AppConstants.appName),
+          routeSettings,
+        ),
+      _ => _fadeRoute(
+          const _PhasePlaceholderScreen(title: AppConstants.appName),
+          routeSettings,
+        ),
+    };
+  }
+
+  static PageRoute<T> _fadeRoute<T>(Widget page, RouteSettings settings) {
+    return PageRouteBuilder<T>(
+      settings: settings,
+      transitionDuration: AppConstants.animNormal,
+      reverseTransitionDuration: AppConstants.animFast,
+      pageBuilder: (_, _, _) => page,
+      transitionsBuilder: (_, animation, _, child) {
+        return FadeTransition(
+          opacity: CurvedAnimation(parent: animation, curve: Curves.easeOut),
+          child: child,
+        );
+      },
+    );
+  }
+}
+
+class _PhasePlaceholderScreen extends StatelessWidget {
+  const _PhasePlaceholderScreen({required this.title});
+
+  final String title;
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+
+    return Scaffold(
+      body: SafeArea(
+        child: Center(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                width: 72,
+                height: 72,
+                decoration: BoxDecoration(
+                  color: colorScheme.primaryContainer,
+                  borderRadius: BorderRadius.circular(AppConstants.radiusXl),
+                ),
+                child: Icon(
+                  Icons.account_balance_wallet_rounded,
+                  size: 36,
+                  color: colorScheme.onPrimaryContainer,
+                ),
+              ),
+              const SizedBox(height: AppConstants.spaceLg),
+              Text(title, style: textTheme.headlineMedium),
+              const SizedBox(height: AppConstants.spaceSm),
+              Text(
+                'Phase 1 Foundation Ready',
+                style: textTheme.bodyMedium?.copyWith(
+                  color: colorScheme.onSurfaceVariant,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

@@ -41,7 +41,7 @@ class MasroofyApp extends StatelessWidget {
                   GlobalWidgetsLocalizations.delegate,
                   GlobalCupertinoLocalizations.delegate,
                 ],
-                initialRoute: AppRouter.onboarding,
+                initialRoute: AppRouter.splash,
                 onGenerateRoute: AppRouter.onGenerateRoute,
               );
             },

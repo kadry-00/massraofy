@@ -14,5 +14,8 @@
   "onboardingStep2Subtitle": "See clear monthly charts, top categories, and compare income against expenses.",
   "onboardingStep3Badge": "100% Offline & Private",
   "onboardingStep3Title": "Stay on Track Every Day",
-  "onboardingStep3Subtitle": "All your data stays on your device with optional daily reminders at 10:00 PM."
+  "onboardingStep3Subtitle": "All your data stays on your device with optional daily reminders at 10:00 PM.",
+  "offlineReady": "Offline Ready",
+  "splashTagline": "Track daily expenses, manage EGP balance,\nand stay in control.",
+  "loadingLocalVault": "Loading local vault..."
 }

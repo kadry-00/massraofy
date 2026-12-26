@@ -481,6 +481,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Transaction added successfully'**
   String get transactionSaved;
+
+  /// No description provided for @historyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get historyTitle;
+
+  /// No description provided for @searchTransactionsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search coffee, Uber, salary...'**
+  String get searchTransactionsHint;
+
+  /// No description provided for @filterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get filterAll;
+
+  /// No description provided for @deleteTransactionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Transaction'**
+  String get deleteTransactionTitle;
+
+  /// No description provided for @deleteTransactionMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to delete this transaction? This cannot be undone.'**
+  String get deleteTransactionMessage;
+
+  /// No description provided for @delete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get delete;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @transactionDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction deleted successfully'**
+  String get transactionDeleted;
+
+  /// No description provided for @noMatchingTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching transactions'**
+  String get noMatchingTransactions;
+
+  /// No description provided for @noMatchingSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Try a different search term or clear the active filter.'**
+  String get noMatchingSubtitle;
 }
 
 class _AppLocalizationsDelegate

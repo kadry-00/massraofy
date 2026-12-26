@@ -211,4 +211,35 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get transactionSaved => 'تمت إضافة المعاملة بنجاح';
+
+  @override
+  String get historyTitle => 'السجل';
+
+  @override
+  String get searchTransactionsHint => 'ابحث عن قهوة، أوبر، راتب...';
+
+  @override
+  String get filterAll => 'الكل';
+
+  @override
+  String get deleteTransactionTitle => 'حذف المعاملة';
+
+  @override
+  String get deleteTransactionMessage =>
+      'هل أنت متأكد من حذف هذه المعاملة؟ لا يمكن التراجع عن ذلك.';
+
+  @override
+  String get delete => 'حذف';
+
+  @override
+  String get cancel => 'إلغاء';
+
+  @override
+  String get transactionDeleted => 'تم حذف المعاملة بنجاح';
+
+  @override
+  String get noMatchingTransactions => 'لا توجد نتائج مطابقة';
+
+  @override
+  String get noMatchingSubtitle => 'جرّب كلمة بحث أخرى أو امسح الفلتر النشط.';
 }

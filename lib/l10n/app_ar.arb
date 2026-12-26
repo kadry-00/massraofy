@@ -63,5 +63,15 @@
   "saveTransaction": "حفظ المعاملة",
   "invalidAmount": "يرجى إدخال مبلغ صحيح أكبر من صفر",
   "itemNameRequired": "يرجى إدخال اسم البند",
-  "transactionSaved": "تمت إضافة المعاملة بنجاح"
+  "transactionSaved": "تمت إضافة المعاملة بنجاح",
+  "historyTitle": "السجل",
+  "searchTransactionsHint": "ابحث عن قهوة، أوبر، راتب...",
+  "filterAll": "الكل",
+  "deleteTransactionTitle": "حذف المعاملة",
+  "deleteTransactionMessage": "هل أنت متأكد من حذف هذه المعاملة؟ لا يمكن التراجع عن ذلك.",
+  "delete": "حذف",
+  "cancel": "إلغاء",
+  "transactionDeleted": "تم حذف المعاملة بنجاح",
+  "noMatchingTransactions": "لا توجد نتائج مطابقة",
+  "noMatchingSubtitle": "جرّب كلمة بحث أخرى أو امسح الفلتر النشط."
 }

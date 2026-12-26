@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../core/constants/app_constants.dart';
 import '../features/onboarding/presentation/pages/onboarding_page.dart';
+import '../features/splash/presentation/pages/splash_page.dart';
 
 /// Centralized route names and transitions for Masroofy.
 abstract final class AppRouter {
@@ -18,13 +19,14 @@ abstract final class AppRouter {
 
   static Route<dynamic> onGenerateRoute(RouteSettings routeSettings) {
     return switch (routeSettings.name) {
+      splash => _fadeRoute(const SplashPage(), routeSettings),
       onboarding => _fadeRoute(const OnboardingPage(), routeSettings),
       dashboard => _fadeRoute(
           const _PhasePlaceholderScreen(title: AppConstants.appName),
           routeSettings,
         ),
       _ => _fadeRoute(
-          const OnboardingPage(),
+          const SplashPage(),
           routeSettings,
         ),
     };

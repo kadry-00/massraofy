@@ -12,19 +12,25 @@ void main() {
     await initServiceLocator();
   });
 
-  testWidgets('Onboarding renders step 1 matching Figma', (
+  testWidgets('Splash renders Figma elements and navigates to Onboarding', (
     WidgetTester tester,
   ) async {
     await tester.pumpWidget(const MasroofyApp());
     await tester.pumpAndSettle();
 
+    expect(find.text('Offline Ready'), findsOneWidget);
+    expect(find.text('Masroofy'), findsOneWidget);
+    expect(find.text('Loading local vault...'), findsOneWidget);
+    expect(find.text('Get Started'), findsOneWidget);
+
+    await tester.tap(find.text('Get Started'));
+    await tester.pumpAndSettle();
+
     expect(find.text('Log Expenses in Seconds'), findsOneWidget);
     expect(find.text('Coffee • EGP 85'), findsOneWidget);
-    expect(find.text('Skip'), findsOneWidget);
-    expect(find.text('Next'), findsOneWidget);
   });
 
-  testWidgets('Onboarding language toggle switches to Arabic RTL', (
+  testWidgets('Language toggle switches Splash and Onboarding to Arabic RTL', (
     WidgetTester tester,
   ) async {
     await tester.pumpWidget(const MasroofyApp());
@@ -33,12 +39,11 @@ void main() {
     await tester.tap(find.text('عربي'));
     await tester.pumpAndSettle();
 
-    expect(find.text('سجّل مصاريفك في ثوانٍ'), findsOneWidget);
-    expect(find.text('تخطي'), findsOneWidget);
-    expect(find.text('التالي'), findsOneWidget);
+    expect(find.text('جاهز أوفلاين'), findsOneWidget);
+    expect(find.text('مصروفي'), findsOneWidget);
 
     final direction = Directionality.of(
-      tester.element(find.text('سجّل مصاريفك في ثوانٍ')),
+      tester.element(find.text('مصروفي')),
     );
     expect(direction, TextDirection.rtl);
   });

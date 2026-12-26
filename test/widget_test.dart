@@ -106,6 +106,51 @@ void main() {
     expect(find.text('Groceries'), findsOneWidget);
   });
 
+  testWidgets('Analytics screen opens from Dashboard and renders charts', (
+    WidgetTester tester,
+  ) async {
+    await sl.reset();
+    SharedPreferences.setMockInitialValues({
+      AppConstants.keyOnboardingDone: true,
+    });
+    await initServiceLocator();
+
+    await tester.pumpWidget(const MasroofyApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Get Started'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Analytics'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Monthly Spending'), findsOneWidget);
+    expect(find.text('Monthly Expense Breakdown'), findsOneWidget);
+    expect(find.text('Spending Trend'), findsOneWidget);
+    expect(find.text('Highest Spending Categories'), findsOneWidget);
+  });
+
+  testWidgets('Smart Suggestions opens from Quick Add on Dashboard', (
+    WidgetTester tester,
+  ) async {
+    await sl.reset();
+    SharedPreferences.setMockInitialValues({
+      AppConstants.keyOnboardingDone: true,
+    });
+    await initServiceLocator();
+
+    await tester.pumpWidget(const MasroofyApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Get Started'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Quick Add'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Smart Suggestions'), findsOneWidget);
+  });
+
   testWidgets('Language toggle switches Splash to Arabic RTL', (
     WidgetTester tester,
   ) async {

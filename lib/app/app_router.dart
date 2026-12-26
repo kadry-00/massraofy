@@ -5,6 +5,7 @@ import '../features/analytics/presentation/pages/analytics_page.dart';
 import '../features/dashboard/presentation/pages/dashboard_page.dart';
 import '../features/onboarding/presentation/pages/onboarding_page.dart';
 import '../features/splash/presentation/pages/splash_page.dart';
+import '../features/suggestions/presentation/pages/smart_suggestions_page.dart';
 import '../features/transactions/presentation/pages/add_transaction_page.dart';
 import '../features/transactions/presentation/pages/transaction_history_page.dart';
 
@@ -36,6 +37,7 @@ abstract final class AppRouter {
       transactionHistory =>
         _fadeRoute(const TransactionHistoryPage(), routeSettings),
       analytics => _fadeRoute(const AnalyticsPage(), routeSettings),
+      suggestions => _fadeRoute(const SmartSuggestionsPage(), routeSettings),
       _ => _fadeRoute(
           const _PhasePlaceholderScreen(title: AppConstants.appName),
           routeSettings,

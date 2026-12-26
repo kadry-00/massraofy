@@ -601,6 +601,54 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Add transactions to unlock your spending charts and saving tips.'**
   String get noAnalyticsYet;
+
+  /// No description provided for @smartSuggestionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Smart Suggestions'**
+  String get smartSuggestionsTitle;
+
+  /// No description provided for @mostUsedCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Most Used Categories'**
+  String get mostUsedCategories;
+
+  /// No description provided for @suggestedForRightNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested for Right Now'**
+  String get suggestedForRightNow;
+
+  /// No description provided for @frequentlyPurchasedItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Frequently Purchased Items'**
+  String get frequentlyPurchasedItems;
+
+  /// No description provided for @timesUsed.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} times'**
+  String timesUsed(int count);
+
+  /// No description provided for @usuallyLoggedAroundNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Usually logged around this time'**
+  String get usuallyLoggedAroundNow;
+
+  /// No description provided for @noSuggestionsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No suggestions yet'**
+  String get noSuggestionsYet;
+
+  /// No description provided for @noSuggestionsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Record a few expenses and Masroofy will learn your frequent items locally.'**
+  String get noSuggestionsSubtitle;
 }
 
 class _AppLocalizationsDelegate

@@ -99,5 +99,18 @@
   "monthly": "Monthly",
   "highestSpendingCategories": "Highest Spending Categories",
   "smartSavingTip": "Smart Saving Tip",
-  "noAnalyticsYet": "Add transactions to unlock your spending charts and saving tips."
+  "noAnalyticsYet": "Add transactions to unlock your spending charts and saving tips.",
+  "smartSuggestionsTitle": "Smart Suggestions",
+  "mostUsedCategories": "Most Used Categories",
+  "suggestedForRightNow": "Suggested for Right Now",
+  "frequentlyPurchasedItems": "Frequently Purchased Items",
+  "timesUsed": "{count} times",
+  "@timesUsed": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "usuallyLoggedAroundNow": "Usually logged around this time",
+  "noSuggestionsYet": "No suggestions yet",
+  "noSuggestionsSubtitle": "Record a few expenses and Masroofy will learn your frequent items locally."
 }

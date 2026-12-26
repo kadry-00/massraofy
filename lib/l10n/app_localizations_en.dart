@@ -211,4 +211,36 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get transactionSaved => 'Transaction added successfully';
+
+  @override
+  String get historyTitle => 'History';
+
+  @override
+  String get searchTransactionsHint => 'Search coffee, Uber, salary...';
+
+  @override
+  String get filterAll => 'All';
+
+  @override
+  String get deleteTransactionTitle => 'Delete Transaction';
+
+  @override
+  String get deleteTransactionMessage =>
+      'Are you sure you want to delete this transaction? This cannot be undone.';
+
+  @override
+  String get delete => 'Delete';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get transactionDeleted => 'Transaction deleted successfully';
+
+  @override
+  String get noMatchingTransactions => 'No matching transactions';
+
+  @override
+  String get noMatchingSubtitle =>
+      'Try a different search term or clear the active filter.';
 }

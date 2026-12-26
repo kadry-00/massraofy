@@ -82,6 +82,30 @@ void main() {
     expect(find.text('Save Transaction'), findsOneWidget);
   });
 
+  testWidgets('Transaction History opens from Dashboard and renders filters', (
+    WidgetTester tester,
+  ) async {
+    await sl.reset();
+    SharedPreferences.setMockInitialValues({
+      AppConstants.keyOnboardingDone: true,
+    });
+    await initServiceLocator();
+
+    await tester.pumpWidget(const MasroofyApp());
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Get Started'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('History'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('All'), findsOneWidget);
+    expect(find.text('Expenses'), findsWidgets);
+    expect(find.text('Income'), findsWidgets);
+    expect(find.text('Groceries'), findsOneWidget);
+  });
+
   testWidgets('Language toggle switches Splash to Arabic RTL', (
     WidgetTester tester,
   ) async {

@@ -5,6 +5,7 @@ import '../features/dashboard/presentation/pages/dashboard_page.dart';
 import '../features/onboarding/presentation/pages/onboarding_page.dart';
 import '../features/splash/presentation/pages/splash_page.dart';
 import '../features/transactions/presentation/pages/add_transaction_page.dart';
+import '../features/transactions/presentation/pages/transaction_history_page.dart';
 
 /// Centralized route names and transitions for Masroofy.
 abstract final class AppRouter {
@@ -31,6 +32,8 @@ abstract final class AppRouter {
           ),
           routeSettings,
         ),
+      transactionHistory =>
+        _fadeRoute(const TransactionHistoryPage(), routeSettings),
       _ => _fadeRoute(
           const _PhasePlaceholderScreen(title: AppConstants.appName),
           routeSettings,

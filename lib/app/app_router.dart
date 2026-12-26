@@ -4,6 +4,7 @@ import '../core/constants/app_constants.dart';
 import '../features/dashboard/presentation/pages/dashboard_page.dart';
 import '../features/onboarding/presentation/pages/onboarding_page.dart';
 import '../features/splash/presentation/pages/splash_page.dart';
+import '../features/transactions/presentation/pages/add_transaction_page.dart';
 
 /// Centralized route names and transitions for Masroofy.
 abstract final class AppRouter {
@@ -19,10 +20,17 @@ abstract final class AppRouter {
   static const String backup = '/backup';
 
   static Route<dynamic> onGenerateRoute(RouteSettings routeSettings) {
+    final args = routeSettings.arguments as Map<String, dynamic>?;
     return switch (routeSettings.name) {
       splash => _fadeRoute(const SplashPage(), routeSettings),
       onboarding => _fadeRoute(const OnboardingPage(), routeSettings),
       dashboard => _fadeRoute(const DashboardPage(), routeSettings),
+      addTransaction => _fadeRoute(
+          AddTransactionPage(
+            initialIsExpense: args?['isExpense'] as bool? ?? true,
+          ),
+          routeSettings,
+        ),
       _ => _fadeRoute(
           const _PhasePlaceholderScreen(title: AppConstants.appName),
           routeSettings,

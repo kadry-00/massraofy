@@ -146,4 +146,69 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get catTransport => 'Transport';
+
+  @override
+  String get catBills => 'Bills';
+
+  @override
+  String get catHealth => 'Health';
+
+  @override
+  String get catShopping => 'Shopping';
+
+  @override
+  String get catSalary => 'Salary';
+
+  @override
+  String get catFreelance => 'Freelance';
+
+  @override
+  String get addTransactionTitle => 'Add Transaction';
+
+  @override
+  String get expense => 'Expense';
+
+  @override
+  String amountWithCurrency(String currency) {
+    return 'Amount ($currency)';
+  }
+
+  @override
+  String get frequentSuggestions => 'Frequent suggestions';
+
+  @override
+  String get viewAll => 'View all';
+
+  @override
+  String get category => 'Category';
+
+  @override
+  String get itemName => 'Item name';
+
+  @override
+  String get itemNameHint => 'e.g. Cilantro Coffee';
+
+  @override
+  String get date => 'Date';
+
+  @override
+  String get time => 'Time';
+
+  @override
+  String get notesOptional => 'Notes (optional)';
+
+  @override
+  String get notesHint => 'Add a short note...';
+
+  @override
+  String get saveTransaction => 'Save Transaction';
+
+  @override
+  String get invalidAmount => 'Please enter a valid amount greater than 0';
+
+  @override
+  String get itemNameRequired => 'Please enter an item name';
+
+  @override
+  String get transactionSaved => 'Transaction added successfully';
 }

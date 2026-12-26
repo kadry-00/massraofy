@@ -146,4 +146,69 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get catTransport => 'مواصلات';
+
+  @override
+  String get catBills => 'فواتير';
+
+  @override
+  String get catHealth => 'صحة';
+
+  @override
+  String get catShopping => 'تسوق';
+
+  @override
+  String get catSalary => 'راتب';
+
+  @override
+  String get catFreelance => 'عمل حر';
+
+  @override
+  String get addTransactionTitle => 'إضافة معاملة';
+
+  @override
+  String get expense => 'مصروف';
+
+  @override
+  String amountWithCurrency(String currency) {
+    return 'المبلغ ($currency)';
+  }
+
+  @override
+  String get frequentSuggestions => 'اقتراحات متكررة';
+
+  @override
+  String get viewAll => 'عرض الكل';
+
+  @override
+  String get category => 'الفئة';
+
+  @override
+  String get itemName => 'اسم البند';
+
+  @override
+  String get itemNameHint => 'مثال: قهوة سيلانترو';
+
+  @override
+  String get date => 'التاريخ';
+
+  @override
+  String get time => 'الوقت';
+
+  @override
+  String get notesOptional => 'ملاحظات (اختياري)';
+
+  @override
+  String get notesHint => 'أضف ملاحظة قصيرة...';
+
+  @override
+  String get saveTransaction => 'حفظ المعاملة';
+
+  @override
+  String get invalidAmount => 'يرجى إدخال مبلغ صحيح أكبر من صفر';
+
+  @override
+  String get itemNameRequired => 'يرجى إدخال اسم البند';
+
+  @override
+  String get transactionSaved => 'تمت إضافة المعاملة بنجاح';
 }

@@ -53,5 +53,31 @@
   "currencyEgp": "EGP",
   "catGroceries": "Groceries",
   "catFood": "Food",
-  "catTransport": "Transport"
+  "catTransport": "Transport",
+  "catBills": "Bills",
+  "catHealth": "Health",
+  "catShopping": "Shopping",
+  "catSalary": "Salary",
+  "catFreelance": "Freelance",
+  "addTransactionTitle": "Add Transaction",
+  "expense": "Expense",
+  "amountWithCurrency": "Amount ({currency})",
+  "@amountWithCurrency": {
+    "placeholders": {
+      "currency": {"type": "String"}
+    }
+  },
+  "frequentSuggestions": "Frequent suggestions",
+  "viewAll": "View all",
+  "category": "Category",
+  "itemName": "Item name",
+  "itemNameHint": "e.g. Cilantro Coffee",
+  "date": "Date",
+  "time": "Time",
+  "notesOptional": "Notes (optional)",
+  "notesHint": "Add a short note...",
+  "saveTransaction": "Save Transaction",
+  "invalidAmount": "Please enter a valid amount greater than 0",
+  "itemNameRequired": "Please enter an item name",
+  "transactionSaved": "Transaction added successfully"
 }

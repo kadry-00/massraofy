@@ -131,7 +131,7 @@ abstract class AppLocalizations {
   /// No description provided for @toggleThemeTooltip.
   ///
   /// In en, this message translates to:
-  /// **'Toggle theme'**
+  /// **'Change app appearance'**
   String get toggleThemeTooltip;
 
   /// No description provided for @onboardingStep1Badge.
@@ -143,13 +143,13 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingStep1Title.
   ///
   /// In en, this message translates to:
-  /// **'Log Expenses in Seconds'**
+  /// **'Track Your Money in Seconds'**
   String get onboardingStep1Title;
 
   /// No description provided for @onboardingStep1Subtitle.
   ///
   /// In en, this message translates to:
-  /// **'Record daily spending and variable income in EGP with one-tap smart suggestions.'**
+  /// **'Keep track of money in and money spent, with quick suggestions for your regular expenses.'**
   String get onboardingStep1Subtitle;
 
   /// No description provided for @onboardingStep2Badge.
@@ -161,13 +161,13 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingStep2Title.
   ///
   /// In en, this message translates to:
-  /// **'Understand Your Spending'**
+  /// **'See Where Your Money Goes'**
   String get onboardingStep2Title;
 
   /// No description provided for @onboardingStep2Subtitle.
   ///
   /// In en, this message translates to:
-  /// **'See clear monthly charts, top categories, and compare income against expenses.'**
+  /// **'Check clear monthly charts, your top spending categories, and how money in compares with money spent.'**
   String get onboardingStep2Subtitle;
 
   /// No description provided for @onboardingStep3Badge.
@@ -185,7 +185,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingStep3Subtitle.
   ///
   /// In en, this message translates to:
-  /// **'All your data stays on your device with optional daily reminders at 10:00 PM.'**
+  /// **'Your data stays on your device. Set an optional daily reminder for 10:00 PM.'**
   String get onboardingStep3Subtitle;
 
   /// No description provided for @offlineReady.
@@ -197,13 +197,13 @@ abstract class AppLocalizations {
   /// No description provided for @splashTagline.
   ///
   /// In en, this message translates to:
-  /// **'Track daily expenses, manage EGP balance,\nand stay in control.'**
+  /// **'Keep up with your money and know\nwhere it goes.'**
   String get splashTagline;
 
   /// No description provided for @loadingLocalVault.
   ///
   /// In en, this message translates to:
-  /// **'Loading local vault...'**
+  /// **'Getting your data ready...'**
   String get loadingLocalVault;
 
   /// No description provided for @goodMorning.
@@ -233,7 +233,7 @@ abstract class AppLocalizations {
   /// No description provided for @availableBalance.
   ///
   /// In en, this message translates to:
-  /// **'Available Balance'**
+  /// **'My Current Balance'**
   String get availableBalance;
 
   /// No description provided for @offline.
@@ -245,37 +245,49 @@ abstract class AppLocalizations {
   /// No description provided for @income.
   ///
   /// In en, this message translates to:
-  /// **'Income'**
+  /// **'Money In'**
   String get income;
 
   /// No description provided for @expenses.
   ///
   /// In en, this message translates to:
-  /// **'Expenses'**
+  /// **'Money Spent'**
   String get expenses;
 
   /// No description provided for @addExpense.
   ///
   /// In en, this message translates to:
-  /// **'Add Expense'**
+  /// **'Record Expense'**
   String get addExpense;
 
   /// No description provided for @addIncome.
   ///
   /// In en, this message translates to:
-  /// **'Add Income'**
+  /// **'Add Money'**
   String get addIncome;
+
+  /// No description provided for @quickRecordExpense.
+  ///
+  /// In en, this message translates to:
+  /// **'Record Expense'**
+  String get quickRecordExpense;
 
   /// No description provided for @monthlySpendingProgress.
   ///
   /// In en, this message translates to:
-  /// **'Monthly Spending Progress'**
+  /// **'Monthly Overview'**
   String get monthlySpendingProgress;
+
+  /// No description provided for @monthlyBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly budget'**
+  String get monthlyBudget;
 
   /// No description provided for @spentOfBudget.
   ///
   /// In en, this message translates to:
-  /// **'{spent} of {budget}'**
+  /// **'Spent {spent} of {budget}'**
   String spentOfBudget(String spent, String budget);
 
   /// No description provided for @amountLeft.
@@ -287,7 +299,7 @@ abstract class AppLocalizations {
   /// No description provided for @recentTransactions.
   ///
   /// In en, this message translates to:
-  /// **'Recent Transactions'**
+  /// **'Recent Money Activity'**
   String get recentTransactions;
 
   /// No description provided for @seeAll.
@@ -299,13 +311,13 @@ abstract class AppLocalizations {
   /// No description provided for @noTransactionsYet.
   ///
   /// In en, this message translates to:
-  /// **'No transactions yet'**
+  /// **'No money activity yet'**
   String get noTransactionsYet;
 
   /// No description provided for @noTransactionsSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Tap Add Expense or Add Income to start tracking your budget.'**
+  /// **'Add money or record your first expense to get started.'**
   String get noTransactionsSubtitle;
 
   /// No description provided for @navHome.
@@ -317,13 +329,13 @@ abstract class AppLocalizations {
   /// No description provided for @navHistory.
   ///
   /// In en, this message translates to:
-  /// **'History'**
+  /// **'Activity'**
   String get navHistory;
 
   /// No description provided for @navAnalytics.
   ///
   /// In en, this message translates to:
-  /// **'Analytics'**
+  /// **'Insights'**
   String get navAnalytics;
 
   /// No description provided for @navSettings.
@@ -338,16 +350,10 @@ abstract class AppLocalizations {
   /// **'EGP'**
   String get currencyEgp;
 
-  /// No description provided for @catGroceries.
-  ///
-  /// In en, this message translates to:
-  /// **'Groceries'**
-  String get catGroceries;
-
   /// No description provided for @catFood.
   ///
   /// In en, this message translates to:
-  /// **'Food'**
+  /// **'Food & Drink'**
   String get catFood;
 
   /// No description provided for @catTransport.
@@ -374,35 +380,263 @@ abstract class AppLocalizations {
   /// **'Shopping'**
   String get catShopping;
 
-  /// No description provided for @catSalary.
+  /// No description provided for @catRent.
+  ///
+  /// In en, this message translates to:
+  /// **'Rent'**
+  String get catRent;
+
+  /// No description provided for @catEducation.
+  ///
+  /// In en, this message translates to:
+  /// **'Education'**
+  String get catEducation;
+
+  /// No description provided for @catEntertainment.
+  ///
+  /// In en, this message translates to:
+  /// **'Entertainment'**
+  String get catEntertainment;
+
+  /// No description provided for @catSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscriptions'**
+  String get catSubscriptions;
+
+  /// No description provided for @catPersonal.
+  ///
+  /// In en, this message translates to:
+  /// **'Personal'**
+  String get catPersonal;
+
+  /// No description provided for @catOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get catOther;
+
+  /// No description provided for @incomeSourceSalary.
   ///
   /// In en, this message translates to:
   /// **'Salary'**
-  String get catSalary;
+  String get incomeSourceSalary;
 
-  /// No description provided for @catFreelance.
+  /// No description provided for @incomeSourceExtraWork.
   ///
   /// In en, this message translates to:
-  /// **'Freelance'**
-  String get catFreelance;
+  /// **'Extra work'**
+  String get incomeSourceExtraWork;
 
-  /// No description provided for @addTransactionTitle.
+  /// No description provided for @incomeSourceFreelance.
   ///
   /// In en, this message translates to:
-  /// **'Add Transaction'**
-  String get addTransactionTitle;
+  /// **'Freelance work'**
+  String get incomeSourceFreelance;
+
+  /// No description provided for @incomeSourceGift.
+  ///
+  /// In en, this message translates to:
+  /// **'Gift'**
+  String get incomeSourceGift;
+
+  /// No description provided for @incomeSourceTransfer.
+  ///
+  /// In en, this message translates to:
+  /// **'Transfer'**
+  String get incomeSourceTransfer;
+
+  /// No description provided for @incomeSourceSale.
+  ///
+  /// In en, this message translates to:
+  /// **'Sale'**
+  String get incomeSourceSale;
+
+  /// No description provided for @incomeSourceOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other source'**
+  String get incomeSourceOther;
+
+  /// No description provided for @incomeFormTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Money'**
+  String get incomeFormTitle;
+
+  /// No description provided for @expenseFormTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Record Expense'**
+  String get expenseFormTitle;
+
+  /// No description provided for @incomeAmountQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'How much money did you get?'**
+  String get incomeAmountQuestion;
+
+  /// No description provided for @expenseAmountQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'How much did you spend?'**
+  String get expenseAmountQuestion;
+
+  /// No description provided for @incomeSourceQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Where did this money come from?'**
+  String get incomeSourceQuestion;
+
+  /// No description provided for @expenseCategoryQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'What did you spend it on?'**
+  String get expenseCategoryQuestion;
+
+  /// No description provided for @expenseDescriptionQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'What exactly did you spend your money on?'**
+  String get expenseDescriptionQuestion;
+
+  /// No description provided for @expenseDescriptionHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe what you spent on...'**
+  String get expenseDescriptionHint;
+
+  /// No description provided for @expenseDescriptionRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please describe what you spent on.'**
+  String get expenseDescriptionRequired;
+
+  /// No description provided for @customCategoryQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'What type of expense is this?'**
+  String get customCategoryQuestion;
+
+  /// No description provided for @customCategoryHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a new category name...'**
+  String get customCategoryHint;
+
+  /// No description provided for @customCategoryNameRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a category name first.'**
+  String get customCategoryNameRequired;
+
+  /// No description provided for @customCategoryMustBeAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Add this category before saving.'**
+  String get customCategoryMustBeAdded;
+
+  /// No description provided for @addCustomCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a new category'**
+  String get addCustomCategory;
+
+  /// No description provided for @manageCustomCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage categories'**
+  String get manageCustomCategories;
+
+  /// No description provided for @customCategoryAlreadyExists.
+  ///
+  /// In en, this message translates to:
+  /// **'This category already exists.'**
+  String get customCategoryAlreadyExists;
+
+  /// No description provided for @customCategoryAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Category added successfully.'**
+  String get customCategoryAdded;
+
+  /// No description provided for @customCategoryRenamed.
+  ///
+  /// In en, this message translates to:
+  /// **'Category renamed successfully.'**
+  String get customCategoryRenamed;
+
+  /// No description provided for @customCategoryDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Category deleted.'**
+  String get customCategoryDeleted;
+
+  /// No description provided for @customCategoryNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This category is no longer available.'**
+  String get customCategoryNotFound;
+
+  /// No description provided for @noCustomCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'You haven\'t added any custom categories yet.'**
+  String get noCustomCategories;
+
+  /// No description provided for @renameCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Rename category'**
+  String get renameCategory;
+
+  /// No description provided for @deleteCustomCategoryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this category?'**
+  String get deleteCustomCategoryTitle;
+
+  /// No description provided for @deleteCustomCategoryMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to delete this category?'**
+  String get deleteCustomCategoryMessage;
+
+  /// No description provided for @customIncomeSourceQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'What was the source of this money?'**
+  String get customIncomeSourceQuestion;
+
+  /// No description provided for @customIncomeSourceHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter an income source...'**
+  String get customIncomeSourceHint;
+
+  /// No description provided for @customIncomeSourceRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter an income source.'**
+  String get customIncomeSourceRequired;
+
+  /// No description provided for @done.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get done;
+
+  /// No description provided for @save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get save;
 
   /// No description provided for @expense.
   ///
   /// In en, this message translates to:
   /// **'Expense'**
   String get expense;
-
-  /// No description provided for @amountWithCurrency.
-  ///
-  /// In en, this message translates to:
-  /// **'Amount ({currency})'**
-  String amountWithCurrency(String currency);
 
   /// No description provided for @frequentSuggestions.
   ///
@@ -416,35 +650,11 @@ abstract class AppLocalizations {
   /// **'View all'**
   String get viewAll;
 
-  /// No description provided for @category.
-  ///
-  /// In en, this message translates to:
-  /// **'Category'**
-  String get category;
-
-  /// No description provided for @itemName.
-  ///
-  /// In en, this message translates to:
-  /// **'Item name'**
-  String get itemName;
-
-  /// No description provided for @itemNameHint.
-  ///
-  /// In en, this message translates to:
-  /// **'e.g. Cilantro Coffee'**
-  String get itemNameHint;
-
   /// No description provided for @date.
   ///
   /// In en, this message translates to:
   /// **'Date'**
   String get date;
-
-  /// No description provided for @time.
-  ///
-  /// In en, this message translates to:
-  /// **'Time'**
-  String get time;
 
   /// No description provided for @notesOptional.
   ///
@@ -458,58 +668,76 @@ abstract class AppLocalizations {
   /// **'Add a short note...'**
   String get notesHint;
 
-  /// No description provided for @saveTransaction.
-  ///
-  /// In en, this message translates to:
-  /// **'Save Transaction'**
-  String get saveTransaction;
-
   /// No description provided for @invalidAmount.
   ///
   /// In en, this message translates to:
   /// **'Please enter a valid amount greater than 0'**
   String get invalidAmount;
 
-  /// No description provided for @itemNameRequired.
+  /// No description provided for @incomeSaved.
   ///
   /// In en, this message translates to:
-  /// **'Please enter an item name'**
-  String get itemNameRequired;
+  /// **'Done! The money has been added to your balance.'**
+  String get incomeSaved;
 
-  /// No description provided for @transactionSaved.
+  /// No description provided for @expenseSaved.
   ///
   /// In en, this message translates to:
-  /// **'Transaction added successfully'**
-  String get transactionSaved;
+  /// **'Done! Your expense has been recorded.'**
+  String get expenseSaved;
+
+  /// No description provided for @saveIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Money'**
+  String get saveIncome;
+
+  /// No description provided for @saveExpense.
+  ///
+  /// In en, this message translates to:
+  /// **'Record Expense'**
+  String get saveExpense;
 
   /// No description provided for @historyTitle.
   ///
   /// In en, this message translates to:
-  /// **'History'**
+  /// **'All My Transactions'**
   String get historyTitle;
 
   /// No description provided for @searchTransactionsHint.
   ///
   /// In en, this message translates to:
-  /// **'Search coffee, Uber, salary...'**
+  /// **'Search for something...'**
   String get searchTransactionsHint;
 
   /// No description provided for @filterAll.
   ///
   /// In en, this message translates to:
-  /// **'All'**
+  /// **'All Activity'**
   String get filterAll;
+
+  /// No description provided for @filterIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Money In'**
+  String get filterIncome;
+
+  /// No description provided for @filterExpenses.
+  ///
+  /// In en, this message translates to:
+  /// **'Money Spent'**
+  String get filterExpenses;
 
   /// No description provided for @deleteTransactionTitle.
   ///
   /// In en, this message translates to:
-  /// **'Delete Transaction'**
+  /// **'Delete this transaction?'**
   String get deleteTransactionTitle;
 
   /// No description provided for @deleteTransactionMessage.
   ///
   /// In en, this message translates to:
-  /// **'Are you sure you want to delete this transaction? This cannot be undone.'**
+  /// **'Are you sure you want to delete this transaction?'**
   String get deleteTransactionMessage;
 
   /// No description provided for @delete.
@@ -517,6 +745,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Delete'**
   String get delete;
+
+  /// No description provided for @edit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get edit;
 
   /// No description provided for @cancel.
   ///
@@ -527,7 +761,7 @@ abstract class AppLocalizations {
   /// No description provided for @transactionDeleted.
   ///
   /// In en, this message translates to:
-  /// **'Transaction deleted successfully'**
+  /// **'Transaction deleted.'**
   String get transactionDeleted;
 
   /// No description provided for @noMatchingTransactions.
@@ -539,25 +773,25 @@ abstract class AppLocalizations {
   /// No description provided for @noMatchingSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Try a different search term or clear the active filter.'**
+  /// **'Try another search or choose a different filter.'**
   String get noMatchingSubtitle;
 
   /// No description provided for @analyticsTitle.
   ///
   /// In en, this message translates to:
-  /// **'Analytics'**
+  /// **'Where Did My Money Go?'**
   String get analyticsTitle;
 
   /// No description provided for @monthlySpending.
   ///
   /// In en, this message translates to:
-  /// **'Monthly Spending'**
+  /// **'Money Spent This Month'**
   String get monthlySpending;
 
   /// No description provided for @monthlyExpenseBreakdown.
   ///
   /// In en, this message translates to:
-  /// **'Monthly Expense Breakdown'**
+  /// **'What Did I Spend My Money On?'**
   String get monthlyExpenseBreakdown;
 
   /// No description provided for @total.
@@ -571,6 +805,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Spending Trend'**
   String get spendingTrend;
+
+  /// No description provided for @monthlyComparisonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'vs. last month: {change}'**
+  String monthlyComparisonLabel(String change);
 
   /// No description provided for @weekly.
   ///
@@ -587,43 +827,43 @@ abstract class AppLocalizations {
   /// No description provided for @highestSpendingCategories.
   ///
   /// In en, this message translates to:
-  /// **'Highest Spending Categories'**
+  /// **'Your Top Spending Categories'**
   String get highestSpendingCategories;
 
   /// No description provided for @smartSavingTip.
   ///
   /// In en, this message translates to:
-  /// **'Smart Saving Tip'**
+  /// **'A Tip to Help You Save'**
   String get smartSavingTip;
 
   /// No description provided for @noAnalyticsYet.
   ///
   /// In en, this message translates to:
-  /// **'Add transactions to unlock your spending charts and saving tips.'**
+  /// **'Add a few transactions to see your spending breakdown.'**
   String get noAnalyticsYet;
 
   /// No description provided for @smartSuggestionsTitle.
   ///
   /// In en, this message translates to:
-  /// **'Smart Suggestions'**
+  /// **'Suggestions for You'**
   String get smartSuggestionsTitle;
 
   /// No description provided for @mostUsedCategories.
   ///
   /// In en, this message translates to:
-  /// **'Most Used Categories'**
+  /// **'Common Spending Categories'**
   String get mostUsedCategories;
 
   /// No description provided for @suggestedForRightNow.
   ///
   /// In en, this message translates to:
-  /// **'Suggested for Right Now'**
+  /// **'Try This Again'**
   String get suggestedForRightNow;
 
   /// No description provided for @frequentlyPurchasedItems.
   ///
   /// In en, this message translates to:
-  /// **'Frequently Purchased Items'**
+  /// **'Things You Spend on Often'**
   String get frequentlyPurchasedItems;
 
   /// No description provided for @timesUsed.
@@ -635,8 +875,14 @@ abstract class AppLocalizations {
   /// No description provided for @usuallyLoggedAroundNow.
   ///
   /// In en, this message translates to:
-  /// **'Usually logged around this time'**
+  /// **'You often spend money on this.'**
   String get usuallyLoggedAroundNow;
+
+  /// No description provided for @reusePreviousTransaction.
+  ///
+  /// In en, this message translates to:
+  /// **'Use This Transaction Again'**
+  String get reusePreviousTransaction;
 
   /// No description provided for @noSuggestionsYet.
   ///
@@ -647,7 +893,7 @@ abstract class AppLocalizations {
   /// No description provided for @noSuggestionsSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Record a few expenses and Masroofy will learn your frequent items locally.'**
+  /// **'Add a few transactions and we\'ll start making suggestions.'**
   String get noSuggestionsSubtitle;
 
   /// No description provided for @settingsTitle.
@@ -659,13 +905,13 @@ abstract class AppLocalizations {
   /// No description provided for @offlinePrivateTitle.
   ///
   /// In en, this message translates to:
-  /// **'100% Offline & Private'**
+  /// **'Your data stays on this device'**
   String get offlinePrivateTitle;
 
   /// No description provided for @offlinePrivateSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'All financial data is stored locally on this device. No account required.'**
+  /// **'Your financial data is stored here. No account needed.'**
   String get offlinePrivateSubtitle;
 
   /// No description provided for @preferences.
@@ -674,28 +920,28 @@ abstract class AppLocalizations {
   /// **'Preferences'**
   String get preferences;
 
-  /// No description provided for @darkMode.
+  /// No description provided for @theme.
   ///
   /// In en, this message translates to:
-  /// **'Dark Mode'**
-  String get darkMode;
+  /// **'Appearance'**
+  String get theme;
 
   /// No description provided for @darkModeSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Switch between Light and Dark theme'**
+  /// **'Switch between light and dark'**
   String get darkModeSubtitle;
 
   /// No description provided for @language.
   ///
   /// In en, this message translates to:
-  /// **'Language'**
+  /// **'App language'**
   String get language;
 
   /// No description provided for @languageSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'English (LTR) / Arabic (RTL)'**
+  /// **'Choose Arabic or English'**
   String get languageSubtitle;
 
   /// No description provided for @languageEnglish.
@@ -731,13 +977,13 @@ abstract class AppLocalizations {
   /// No description provided for @dailyReminder.
   ///
   /// In en, this message translates to:
-  /// **'Daily Reminder'**
+  /// **'Remind me to log my spending'**
   String get dailyReminder;
 
   /// No description provided for @dailyReminderSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Active • Every day at 10:00 PM'**
+  /// **'A daily reminder on this device'**
   String get dailyReminderSubtitle;
 
   /// No description provided for @backupAndRestore.
@@ -749,7 +995,7 @@ abstract class AppLocalizations {
   /// No description provided for @backupDescription.
   ///
   /// In en, this message translates to:
-  /// **'Export a local backup file to your phone storage or restore from an existing backup.'**
+  /// **'Back up your financial data or restore a previous copy.'**
   String get backupDescription;
 
   /// No description provided for @backup.
@@ -767,7 +1013,7 @@ abstract class AppLocalizations {
   /// No description provided for @backupComingSoon.
   ///
   /// In en, this message translates to:
-  /// **'Local JSON backup will be connected in the database phase.'**
+  /// **'Backup and restore will be available later.'**
   String get backupComingSoon;
 
   /// No description provided for @localAndroidNotification.
@@ -779,7 +1025,7 @@ abstract class AppLocalizations {
   /// No description provided for @reminderTime.
   ///
   /// In en, this message translates to:
-  /// **'Reminder Time'**
+  /// **'What time should I remind you?'**
   String get reminderTime;
 
   /// No description provided for @notificationPreview.
@@ -791,7 +1037,7 @@ abstract class AppLocalizations {
   /// No description provided for @reminderNotificationBody.
   ///
   /// In en, this message translates to:
-  /// **'Don\'t forget to record your expenses today!'**
+  /// **'Don\'t forget to log what you spent today!'**
   String get reminderNotificationBody;
 
   /// No description provided for @openAddExpense.
@@ -799,6 +1045,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Open Add Expense'**
   String get openAddExpense;
+
+  /// No description provided for @weekOfMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Week {week}'**
+  String weekOfMonth(int week);
+
+  /// No description provided for @phaseFoundationReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Phase 1 foundation is ready.'**
+  String get phaseFoundationReady;
 }
 
 class _AppLocalizationsDelegate

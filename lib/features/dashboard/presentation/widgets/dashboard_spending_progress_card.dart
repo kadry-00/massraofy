@@ -19,9 +19,17 @@ class DashboardSpendingProgressCard extends StatelessWidget {
   String _categoryLabel(BuildContext context, String key) {
     final l10n = context.l10n;
     return switch (key) {
-      'groceries' => l10n.catGroceries,
       'food' => l10n.catFood,
       'transport' => l10n.catTransport,
+      'shopping' => l10n.catShopping,
+      'bills' => l10n.catBills,
+      'rent' => l10n.catRent,
+      'education' => l10n.catEducation,
+      'health' => l10n.catHealth,
+      'entertainment' => l10n.catEntertainment,
+      'subscriptions' => l10n.catSubscriptions,
+      'personal' => l10n.catPersonal,
+      'other' => l10n.catOther,
       _ => key,
     };
   }
@@ -55,6 +63,13 @@ class DashboardSpendingProgressCard extends StatelessWidget {
                 ),
               ),
             ],
+          ),
+          const SizedBox(height: AppConstants.spaceSm),
+          Text(
+            l10n.monthlyBudget,
+            style: textTheme.bodySmall?.copyWith(
+              color: colorScheme.onSurfaceVariant,
+            ),
           ),
           const SizedBox(height: AppConstants.spaceMd),
           ClipRRect(

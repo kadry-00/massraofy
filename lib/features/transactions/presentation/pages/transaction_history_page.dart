@@ -50,10 +50,11 @@ class _TransactionHistoryViewState extends State<_TransactionHistoryView> {
 
   Map<String, List<TransactionRecord>> _groupByDate(
     List<TransactionRecord> records,
+    String locale,
   ) {
     final grouped = <String, List<TransactionRecord>>{};
     for (final record in records) {
-      final key = DateFormat('MMM d').format(record.dateTime);
+      final key = DateFormat('MMM d', locale).format(record.dateTime);
       grouped.putIfAbsent(key, () => []).add(record);
     }
     return grouped;
@@ -102,7 +103,8 @@ class _TransactionHistoryViewState extends State<_TransactionHistoryView> {
     return BlocBuilder<TransactionHistoryCubit, TransactionHistoryState>(
       builder: (context, state) {
         final filtered = state.filteredTransactions;
-        final grouped = _groupByDate(filtered);
+        final locale = Localizations.localeOf(context).languageCode;
+        final grouped = _groupByDate(filtered, locale);
 
         return Scaffold(
           body: SafeArea(

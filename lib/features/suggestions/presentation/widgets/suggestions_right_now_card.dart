@@ -31,6 +31,8 @@ class SuggestionsRightNowCard extends StatelessWidget {
     final iconFg = isDark
         ? AppColors.onWarningContainerDark
         : AppColors.onWarningContainerLight;
+    final expenseColor =
+        isDark ? AppColors.expenseDark : AppColors.expenseLight;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -39,54 +41,55 @@ class SuggestionsRightNowCard extends StatelessWidget {
         const SizedBox(height: AppConstants.spaceMd),
         AppCard(
           padding: const EdgeInsets.all(AppConstants.spaceLg),
-          child: Row(
+          child: Column(
             children: [
-              Container(
-                width: 48,
-                height: 48,
-                decoration: BoxDecoration(
-                  color: iconBg,
-                  borderRadius: BorderRadius.circular(AppConstants.radiusMd),
-                ),
-                child: Icon(item.icon, size: 22, color: iconFg),
-              ),
-              const SizedBox(width: AppConstants.spaceMd),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(item.title, style: textTheme.titleMedium),
-                    const SizedBox(height: 2),
-                    Text(
-                      l10n.usuallyLoggedAroundNow,
-                      style: textTheme.bodySmall?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
-                      ),
+              Row(
+                children: [
+                  Container(
+                    width: 48,
+                    height: 48,
+                    decoration: BoxDecoration(
+                      color: iconBg,
+                      borderRadius:
+                          BorderRadius.circular(AppConstants.radiusMd),
                     ),
-                  ],
-                ),
+                    child: Icon(item.icon, size: 22, color: iconFg),
+                  ),
+                  const SizedBox(width: AppConstants.spaceMd),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(item.title, style: textTheme.titleMedium),
+                        const SizedBox(height: 2),
+                        Text(
+                          l10n.usuallyLoggedAroundNow,
+                          style: textTheme.bodySmall?.copyWith(
+                            color: colorScheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: AppConstants.spaceSm),
+                  Text(
+                    CurrencyFormatter.formatSigned(
+                      item.amount,
+                      isIncome: false,
+                      currencySymbol: l10n.currencyEgp,
+                    ),
+                    style: textTheme.labelLarge?.copyWith(
+                      color: expenseColor,
+                    ),
+                  ),
+                ],
               ),
-              const SizedBox(width: AppConstants.spaceSm),
-              ElevatedButton(
-                onPressed: onQuickAdd,
-                style: ElevatedButton.styleFrom(
-                  backgroundColor: colorScheme.primary,
-                  foregroundColor: colorScheme.onPrimary,
-                  minimumSize: const Size(0, 36),
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: AppConstants.spaceMd,
-                  ),
-                  shape: RoundedRectangleBorder(
-                    borderRadius:
-                        BorderRadius.circular(AppConstants.radiusFull),
-                  ),
-                ),
-                child: Text(
-                  CurrencyFormatter.formatSigned(
-                    item.amount,
-                    isIncome: true,
-                    currencySymbol: l10n.currencyEgp,
-                  ),
+              const SizedBox(height: AppConstants.spaceSm),
+              Align(
+                alignment: AlignmentDirectional.centerEnd,
+                child: TextButton(
+                  onPressed: onQuickAdd,
+                  child: Text(l10n.reusePreviousTransaction),
                 ),
               ),
             ],

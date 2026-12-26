@@ -2,44 +2,128 @@ import 'package:flutter/material.dart';
 
 import '../../../../core/constants/app_constants.dart';
 import '../../../../core/extensions/context_extensions.dart';
+import '../../domain/entities/custom_expense_category.dart';
+import '../../domain/entities/income_source_type.dart';
 import '../../domain/entities/transaction_category_type.dart';
+import '../../domain/entities/transaction_classification.dart';
 
-/// 4-column selectable category grid matching Figma `22:368` & `22:1182`.
 class TransactionCategoryGrid extends StatelessWidget {
   const TransactionCategoryGrid({
     super.key,
     required this.selectedCategory,
+    required this.customCategories,
     required this.onSelect,
+    required this.onManageCategories,
   });
 
-  final TransactionCategoryType selectedCategory;
-  final ValueChanged<TransactionCategoryType> onSelect;
+  final ExpenseClassification selectedCategory;
+  final List<CustomExpenseCategory> customCategories;
+  final ValueChanged<ExpenseClassification> onSelect;
+  final VoidCallback onManageCategories;
 
-  String _label(BuildContext context, TransactionCategoryType type) {
+  String _label(BuildContext context, ExpenseClassification category) {
     final l10n = context.l10n;
-    return switch (type) {
+    if (category is CustomExpenseCategory) return category.name;
+
+    return switch (category) {
       TransactionCategoryType.food => l10n.catFood,
-      TransactionCategoryType.groceries => l10n.catGroceries,
       TransactionCategoryType.transport => l10n.catTransport,
-      TransactionCategoryType.bills => l10n.catBills,
-      TransactionCategoryType.health => l10n.catHealth,
       TransactionCategoryType.shopping => l10n.catShopping,
-      TransactionCategoryType.salary => l10n.catSalary,
-      TransactionCategoryType.freelance => l10n.catFreelance,
+      TransactionCategoryType.bills => l10n.catBills,
+      TransactionCategoryType.rent => l10n.catRent,
+      TransactionCategoryType.education => l10n.catEducation,
+      TransactionCategoryType.health => l10n.catHealth,
+      TransactionCategoryType.entertainment => l10n.catEntertainment,
+      TransactionCategoryType.subscriptions => l10n.catSubscriptions,
+      TransactionCategoryType.personal => l10n.catPersonal,
+      TransactionCategoryType.other => l10n.catOther,
+      _ => category.name,
     };
   }
 
   @override
   Widget build(BuildContext context) {
+    return _TransactionClassificationGrid<ExpenseClassification>(
+      title: context.l10n.expenseCategoryQuestion,
+      options: [...TransactionCategoryType.values, ...customCategories],
+      selected: selectedCategory,
+      labelFor: (category) => _label(context, category),
+      onSelect: onSelect,
+      footer: Align(
+        alignment: AlignmentDirectional.centerStart,
+        child: TextButton.icon(
+          onPressed: onManageCategories,
+          icon: const Icon(Icons.tune_rounded, size: 18),
+          label: Text(context.l10n.manageCustomCategories),
+        ),
+      ),
+    );
+  }
+}
+
+class IncomeSourceGrid extends StatelessWidget {
+  const IncomeSourceGrid({
+    super.key,
+    required this.selectedSource,
+    required this.onSelect,
+  });
+
+  final IncomeSourceType selectedSource;
+  final ValueChanged<IncomeSourceType> onSelect;
+
+  String _label(BuildContext context, IncomeSourceType source) {
+    final l10n = context.l10n;
+    return switch (source) {
+      IncomeSourceType.salary => l10n.incomeSourceSalary,
+      IncomeSourceType.extraWork => l10n.incomeSourceExtraWork,
+      IncomeSourceType.freelance => l10n.incomeSourceFreelance,
+      IncomeSourceType.gift => l10n.incomeSourceGift,
+      IncomeSourceType.transfer => l10n.incomeSourceTransfer,
+      IncomeSourceType.sale => l10n.incomeSourceSale,
+      IncomeSourceType.other => l10n.incomeSourceOther,
+    };
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return _TransactionClassificationGrid<IncomeSourceType>(
+      title: context.l10n.incomeSourceQuestion,
+      options: IncomeSourceType.values,
+      selected: selectedSource,
+      labelFor: (source) => _label(context, source),
+      onSelect: onSelect,
+    );
+  }
+}
+
+class _TransactionClassificationGrid<T extends TransactionClassification>
+    extends StatelessWidget {
+  const _TransactionClassificationGrid({
+    required this.title,
+    required this.options,
+    required this.selected,
+    required this.labelFor,
+    required this.onSelect,
+    this.footer,
+  });
+
+  final String title;
+  final List<T> options;
+  final T selected;
+  final String Function(T) labelFor;
+  final ValueChanged<T> onSelect;
+  final Widget? footer;
+
+  @override
+  Widget build(BuildContext context) {
     final colorScheme = context.colorScheme;
     final textTheme = context.textTheme;
-    final l10n = context.l10n;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          l10n.category,
+          title,
           style: textTheme.labelMedium?.copyWith(
             color: colorScheme.onSurfaceVariant,
           ),
@@ -48,19 +132,19 @@ class TransactionCategoryGrid extends StatelessWidget {
         GridView.builder(
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
-          itemCount: TransactionCategoryType.values.length,
+          itemCount: options.length,
           gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: 4,
+            crossAxisCount: 3,
             mainAxisSpacing: AppConstants.spaceSm,
             crossAxisSpacing: AppConstants.spaceSm,
-            childAspectRatio: 1.05,
+            childAspectRatio: 1.15,
           ),
           itemBuilder: (context, index) {
-            final category = TransactionCategoryType.values[index];
-            final isSelected = category == selectedCategory;
+            final option = options[index];
+            final isSelected = option.id == selected.id;
 
             return InkWell(
-              onTap: () => onSelect(category),
+              onTap: () => onSelect(option),
               borderRadius: BorderRadius.circular(AppConstants.radiusMd),
               child: AnimatedContainer(
                 duration: AppConstants.animFast,
@@ -80,7 +164,7 @@ class TransactionCategoryGrid extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Icon(
-                      category.icon,
+                      option.icon,
                       size: 20,
                       color: isSelected
                           ? colorScheme.onPrimaryContainer
@@ -88,15 +172,17 @@ class TransactionCategoryGrid extends StatelessWidget {
                     ),
                     const SizedBox(height: AppConstants.spaceXs),
                     Text(
-                      _label(context, category),
+                      labelFor(option),
                       style: textTheme.labelSmall?.copyWith(
                         color: isSelected
                             ? colorScheme.onPrimaryContainer
                             : colorScheme.onSurface,
-                        fontWeight:
-                            isSelected ? FontWeight.w600 : FontWeight.w500,
+                        fontWeight: isSelected
+                            ? FontWeight.w600
+                            : FontWeight.w500,
                       ),
-                      maxLines: 1,
+                      maxLines: 2,
+                      textAlign: TextAlign.center,
                       overflow: TextOverflow.ellipsis,
                     ),
                   ],
@@ -105,6 +191,10 @@ class TransactionCategoryGrid extends StatelessWidget {
             );
           },
         ),
+        if (footer != null) ...[
+          const SizedBox(height: AppConstants.spaceSm),
+          footer!,
+        ],
       ],
     );
   }

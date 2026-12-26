@@ -35,7 +35,7 @@ class SettingsPreferencesCard extends StatelessWidget {
             children: [
               _SettingsRow(
                 icon: Icons.dark_mode_outlined,
-                title: l10n.darkMode,
+                title: l10n.theme,
                 subtitle: l10n.darkModeSubtitle,
                 trailing: Switch(
                   value: isDark,
@@ -76,7 +76,7 @@ class SettingsPreferencesCard extends StatelessWidget {
                 title: l10n.currency,
                 subtitle: l10n.currencySubtitle,
                 trailing: Text(
-                  'EGP (ج.م)',
+                  l10n.currencyEgp,
                   style: textTheme.labelMedium?.copyWith(
                     color: colorScheme.primary,
                   ),

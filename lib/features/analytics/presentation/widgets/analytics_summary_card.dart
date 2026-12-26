@@ -74,7 +74,7 @@ class AnalyticsSummaryCard extends StatelessWidget {
                   Icon(Icons.trending_down_rounded, size: 14, color: badgeFg),
                   const SizedBox(width: AppConstants.spaceXs),
                   Text(
-                    comparisonLabel!,
+                    l10n.monthlyComparisonLabel(comparisonLabel!),
                     style: textTheme.labelSmall?.copyWith(
                       color: badgeFg,
                       fontWeight: FontWeight.w600,

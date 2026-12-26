@@ -2,7 +2,7 @@ import 'package:equatable/equatable.dart';
 
 import '../../domain/entities/transaction_record.dart';
 
-enum HistoryFilter { all, expenses, income, groceries }
+enum HistoryFilter { all, income, expenses }
 
 class TransactionHistoryState extends Equatable {
   const TransactionHistoryState({
@@ -22,11 +22,10 @@ class TransactionHistoryState extends Equatable {
         HistoryFilter.all => true,
         HistoryFilter.expenses => !tx.isIncome,
         HistoryFilter.income => tx.isIncome,
-        HistoryFilter.groceries => tx.category.id == 'groceries',
       };
       final matchesQuery = query.isEmpty ||
           tx.title.toLowerCase().contains(query) ||
-          tx.category.id.toLowerCase().contains(query);
+          tx.classification.id.toLowerCase().contains(query);
       return matchesFilter && matchesQuery;
     }).toList();
   }

@@ -25,27 +25,27 @@ class AppLocalizationsEn extends AppLocalizations {
   String get getStarted => 'Get Started';
 
   @override
-  String get toggleThemeTooltip => 'Toggle theme';
+  String get toggleThemeTooltip => 'Change app appearance';
 
   @override
   String get onboardingStep1Badge => 'Coffee • EGP 85';
 
   @override
-  String get onboardingStep1Title => 'Log Expenses in Seconds';
+  String get onboardingStep1Title => 'Track Your Money in Seconds';
 
   @override
   String get onboardingStep1Subtitle =>
-      'Record daily spending and variable income in EGP with one-tap smart suggestions.';
+      'Keep track of money in and money spent, with quick suggestions for your regular expenses.';
 
   @override
   String get onboardingStep2Badge => 'Monthly Overview';
 
   @override
-  String get onboardingStep2Title => 'Understand Your Spending';
+  String get onboardingStep2Title => 'See Where Your Money Goes';
 
   @override
   String get onboardingStep2Subtitle =>
-      'See clear monthly charts, top categories, and compare income against expenses.';
+      'Check clear monthly charts, your top spending categories, and how money in compares with money spent.';
 
   @override
   String get onboardingStep3Badge => '100% Offline & Private';
@@ -55,17 +55,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get onboardingStep3Subtitle =>
-      'All your data stays on your device with optional daily reminders at 10:00 PM.';
+      'Your data stays on your device. Set an optional daily reminder for 10:00 PM.';
 
   @override
   String get offlineReady => 'Offline Ready';
 
   @override
   String get splashTagline =>
-      'Track daily expenses, manage EGP balance,\nand stay in control.';
+      'Keep up with your money and know\nwhere it goes.';
 
   @override
-  String get loadingLocalVault => 'Loading local vault...';
+  String get loadingLocalVault => 'Getting your data ready...';
 
   @override
   String get goodMorning => 'Good morning';
@@ -80,29 +80,35 @@ class AppLocalizationsEn extends AppLocalizations {
   String get quickAdd => 'Quick Add';
 
   @override
-  String get availableBalance => 'Available Balance';
+  String get availableBalance => 'My Current Balance';
 
   @override
   String get offline => 'Offline';
 
   @override
-  String get income => 'Income';
+  String get income => 'Money In';
 
   @override
-  String get expenses => 'Expenses';
+  String get expenses => 'Money Spent';
 
   @override
-  String get addExpense => 'Add Expense';
+  String get addExpense => 'Record Expense';
 
   @override
-  String get addIncome => 'Add Income';
+  String get addIncome => 'Add Money';
 
   @override
-  String get monthlySpendingProgress => 'Monthly Spending Progress';
+  String get quickRecordExpense => 'Record Expense';
+
+  @override
+  String get monthlySpendingProgress => 'Monthly Overview';
+
+  @override
+  String get monthlyBudget => 'Monthly budget';
 
   @override
   String spentOfBudget(String spent, String budget) {
-    return '$spent of $budget';
+    return 'Spent $spent of $budget';
   }
 
   @override
@@ -111,26 +117,26 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get recentTransactions => 'Recent Transactions';
+  String get recentTransactions => 'Recent Money Activity';
 
   @override
   String get seeAll => 'See all';
 
   @override
-  String get noTransactionsYet => 'No transactions yet';
+  String get noTransactionsYet => 'No money activity yet';
 
   @override
   String get noTransactionsSubtitle =>
-      'Tap Add Expense or Add Income to start tracking your budget.';
+      'Add money or record your first expense to get started.';
 
   @override
   String get navHome => 'Home';
 
   @override
-  String get navHistory => 'History';
+  String get navHistory => 'Activity';
 
   @override
-  String get navAnalytics => 'Analytics';
+  String get navAnalytics => 'Insights';
 
   @override
   String get navSettings => 'Settings';
@@ -139,10 +145,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get currencyEgp => 'EGP';
 
   @override
-  String get catGroceries => 'Groceries';
-
-  @override
-  String get catFood => 'Food';
+  String get catFood => 'Food & Drink';
 
   @override
   String get catTransport => 'Transport';
@@ -157,21 +160,136 @@ class AppLocalizationsEn extends AppLocalizations {
   String get catShopping => 'Shopping';
 
   @override
-  String get catSalary => 'Salary';
+  String get catRent => 'Rent';
 
   @override
-  String get catFreelance => 'Freelance';
+  String get catEducation => 'Education';
 
   @override
-  String get addTransactionTitle => 'Add Transaction';
+  String get catEntertainment => 'Entertainment';
+
+  @override
+  String get catSubscriptions => 'Subscriptions';
+
+  @override
+  String get catPersonal => 'Personal';
+
+  @override
+  String get catOther => 'Other';
+
+  @override
+  String get incomeSourceSalary => 'Salary';
+
+  @override
+  String get incomeSourceExtraWork => 'Extra work';
+
+  @override
+  String get incomeSourceFreelance => 'Freelance work';
+
+  @override
+  String get incomeSourceGift => 'Gift';
+
+  @override
+  String get incomeSourceTransfer => 'Transfer';
+
+  @override
+  String get incomeSourceSale => 'Sale';
+
+  @override
+  String get incomeSourceOther => 'Other source';
+
+  @override
+  String get incomeFormTitle => 'Add Money';
+
+  @override
+  String get expenseFormTitle => 'Record Expense';
+
+  @override
+  String get incomeAmountQuestion => 'How much money did you get?';
+
+  @override
+  String get expenseAmountQuestion => 'How much did you spend?';
+
+  @override
+  String get incomeSourceQuestion => 'Where did this money come from?';
+
+  @override
+  String get expenseCategoryQuestion => 'What did you spend it on?';
+
+  @override
+  String get expenseDescriptionQuestion =>
+      'What exactly did you spend your money on?';
+
+  @override
+  String get expenseDescriptionHint => 'Describe what you spent on...';
+
+  @override
+  String get expenseDescriptionRequired => 'Please describe what you spent on.';
+
+  @override
+  String get customCategoryQuestion => 'What type of expense is this?';
+
+  @override
+  String get customCategoryHint => 'Enter a new category name...';
+
+  @override
+  String get customCategoryNameRequired => 'Enter a category name first.';
+
+  @override
+  String get customCategoryMustBeAdded => 'Add this category before saving.';
+
+  @override
+  String get addCustomCategory => 'Add a new category';
+
+  @override
+  String get manageCustomCategories => 'Manage categories';
+
+  @override
+  String get customCategoryAlreadyExists => 'This category already exists.';
+
+  @override
+  String get customCategoryAdded => 'Category added successfully.';
+
+  @override
+  String get customCategoryRenamed => 'Category renamed successfully.';
+
+  @override
+  String get customCategoryDeleted => 'Category deleted.';
+
+  @override
+  String get customCategoryNotFound => 'This category is no longer available.';
+
+  @override
+  String get noCustomCategories =>
+      'You haven\'t added any custom categories yet.';
+
+  @override
+  String get renameCategory => 'Rename category';
+
+  @override
+  String get deleteCustomCategoryTitle => 'Delete this category?';
+
+  @override
+  String get deleteCustomCategoryMessage =>
+      'Are you sure you want to delete this category?';
+
+  @override
+  String get customIncomeSourceQuestion => 'What was the source of this money?';
+
+  @override
+  String get customIncomeSourceHint => 'Enter an income source...';
+
+  @override
+  String get customIncomeSourceRequired => 'Please enter an income source.';
+
+  @override
+  String get done => 'Done';
+
+  @override
+  String get save => 'Save';
 
   @override
   String get expense => 'Expense';
-
-  @override
-  String amountWithCurrency(String currency) {
-    return 'Amount ($currency)';
-  }
 
   @override
   String get frequentSuggestions => 'Frequent suggestions';
@@ -180,19 +298,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get viewAll => 'View all';
 
   @override
-  String get category => 'Category';
-
-  @override
-  String get itemName => 'Item name';
-
-  @override
-  String get itemNameHint => 'e.g. Cilantro Coffee';
-
-  @override
   String get date => 'Date';
-
-  @override
-  String get time => 'Time';
 
   @override
   String get notesOptional => 'Notes (optional)';
@@ -201,57 +307,69 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notesHint => 'Add a short note...';
 
   @override
-  String get saveTransaction => 'Save Transaction';
-
-  @override
   String get invalidAmount => 'Please enter a valid amount greater than 0';
 
   @override
-  String get itemNameRequired => 'Please enter an item name';
+  String get incomeSaved => 'Done! The money has been added to your balance.';
 
   @override
-  String get transactionSaved => 'Transaction added successfully';
+  String get expenseSaved => 'Done! Your expense has been recorded.';
 
   @override
-  String get historyTitle => 'History';
+  String get saveIncome => 'Add Money';
 
   @override
-  String get searchTransactionsHint => 'Search coffee, Uber, salary...';
+  String get saveExpense => 'Record Expense';
 
   @override
-  String get filterAll => 'All';
+  String get historyTitle => 'All My Transactions';
 
   @override
-  String get deleteTransactionTitle => 'Delete Transaction';
+  String get searchTransactionsHint => 'Search for something...';
+
+  @override
+  String get filterAll => 'All Activity';
+
+  @override
+  String get filterIncome => 'Money In';
+
+  @override
+  String get filterExpenses => 'Money Spent';
+
+  @override
+  String get deleteTransactionTitle => 'Delete this transaction?';
 
   @override
   String get deleteTransactionMessage =>
-      'Are you sure you want to delete this transaction? This cannot be undone.';
+      'Are you sure you want to delete this transaction?';
 
   @override
   String get delete => 'Delete';
 
   @override
+  String get edit => 'Edit';
+
+  @override
   String get cancel => 'Cancel';
 
   @override
-  String get transactionDeleted => 'Transaction deleted successfully';
+  String get transactionDeleted => 'Transaction deleted.';
 
   @override
   String get noMatchingTransactions => 'No matching transactions';
 
   @override
   String get noMatchingSubtitle =>
-      'Try a different search term or clear the active filter.';
+      'Try another search or choose a different filter.';
 
   @override
-  String get analyticsTitle => 'Analytics';
+  String get analyticsTitle => 'Where Did My Money Go?';
 
   @override
-  String get monthlySpending => 'Monthly Spending';
+  String get monthlySpending => 'Money Spent This Month';
 
   @override
-  String get monthlyExpenseBreakdown => 'Monthly Expense Breakdown';
+  String get monthlyExpenseBreakdown => 'What Did I Spend My Money On?';
 
   @override
   String get total => 'Total';
@@ -260,32 +378,37 @@ class AppLocalizationsEn extends AppLocalizations {
   String get spendingTrend => 'Spending Trend';
 
   @override
+  String monthlyComparisonLabel(String change) {
+    return 'vs. last month: $change';
+  }
+
+  @override
   String get weekly => 'Weekly';
 
   @override
   String get monthly => 'Monthly';
 
   @override
-  String get highestSpendingCategories => 'Highest Spending Categories';
+  String get highestSpendingCategories => 'Your Top Spending Categories';
 
   @override
-  String get smartSavingTip => 'Smart Saving Tip';
+  String get smartSavingTip => 'A Tip to Help You Save';
 
   @override
   String get noAnalyticsYet =>
-      'Add transactions to unlock your spending charts and saving tips.';
+      'Add a few transactions to see your spending breakdown.';
 
   @override
-  String get smartSuggestionsTitle => 'Smart Suggestions';
+  String get smartSuggestionsTitle => 'Suggestions for You';
 
   @override
-  String get mostUsedCategories => 'Most Used Categories';
+  String get mostUsedCategories => 'Common Spending Categories';
 
   @override
-  String get suggestedForRightNow => 'Suggested for Right Now';
+  String get suggestedForRightNow => 'Try This Again';
 
   @override
-  String get frequentlyPurchasedItems => 'Frequently Purchased Items';
+  String get frequentlyPurchasedItems => 'Things You Spend on Often';
 
   @override
   String timesUsed(int count) {
@@ -293,39 +416,42 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get usuallyLoggedAroundNow => 'Usually logged around this time';
+  String get usuallyLoggedAroundNow => 'You often spend money on this.';
+
+  @override
+  String get reusePreviousTransaction => 'Use This Transaction Again';
 
   @override
   String get noSuggestionsYet => 'No suggestions yet';
 
   @override
   String get noSuggestionsSubtitle =>
-      'Record a few expenses and Masroofy will learn your frequent items locally.';
+      'Add a few transactions and we\'ll start making suggestions.';
 
   @override
   String get settingsTitle => 'Settings';
 
   @override
-  String get offlinePrivateTitle => '100% Offline & Private';
+  String get offlinePrivateTitle => 'Your data stays on this device';
 
   @override
   String get offlinePrivateSubtitle =>
-      'All financial data is stored locally on this device. No account required.';
+      'Your financial data is stored here. No account needed.';
 
   @override
   String get preferences => 'Preferences';
 
   @override
-  String get darkMode => 'Dark Mode';
+  String get theme => 'Appearance';
 
   @override
-  String get darkModeSubtitle => 'Switch between Light and Dark theme';
+  String get darkModeSubtitle => 'Switch between light and dark';
 
   @override
-  String get language => 'Language';
+  String get language => 'App language';
 
   @override
-  String get languageSubtitle => 'English (LTR) / Arabic (RTL)';
+  String get languageSubtitle => 'Choose Arabic or English';
 
   @override
   String get languageEnglish => 'English';
@@ -343,17 +469,17 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notifications => 'Notifications';
 
   @override
-  String get dailyReminder => 'Daily Reminder';
+  String get dailyReminder => 'Remind me to log my spending';
 
   @override
-  String get dailyReminderSubtitle => 'Active • Every day at 10:00 PM';
+  String get dailyReminderSubtitle => 'A daily reminder on this device';
 
   @override
   String get backupAndRestore => 'Backup & Restore';
 
   @override
   String get backupDescription =>
-      'Export a local backup file to your phone storage or restore from an existing backup.';
+      'Back up your financial data or restore a previous copy.';
 
   @override
   String get backup => 'Backup';
@@ -362,22 +488,29 @@ class AppLocalizationsEn extends AppLocalizations {
   String get restore => 'Restore';
 
   @override
-  String get backupComingSoon =>
-      'Local JSON backup will be connected in the database phase.';
+  String get backupComingSoon => 'Backup and restore will be available later.';
 
   @override
   String get localAndroidNotification => 'Local Android notification';
 
   @override
-  String get reminderTime => 'Reminder Time';
+  String get reminderTime => 'What time should I remind you?';
 
   @override
   String get notificationPreview => 'Notification Preview';
 
   @override
   String get reminderNotificationBody =>
-      'Don\'t forget to record your expenses today!';
+      'Don\'t forget to log what you spent today!';
 
   @override
   String get openAddExpense => 'Open Add Expense';
+
+  @override
+  String weekOfMonth(int week) {
+    return 'Week $week';
+  }
+
+  @override
+  String get phaseFoundationReady => 'Phase 1 foundation is ready.';
 }

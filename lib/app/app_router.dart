@@ -9,6 +9,7 @@ import '../features/splash/presentation/pages/splash_page.dart';
 import '../features/suggestions/presentation/pages/smart_suggestions_page.dart';
 import '../features/transactions/presentation/pages/add_transaction_page.dart';
 import '../features/transactions/presentation/pages/transaction_history_page.dart';
+import '../l10n/app_localizations.dart';
 
 /// Centralized route names and transitions for Masroofy.
 abstract final class AppRouter {
@@ -96,7 +97,7 @@ class _PhasePlaceholderScreen extends StatelessWidget {
               Text(title, style: textTheme.headlineMedium),
               const SizedBox(height: AppConstants.spaceSm),
               Text(
-                'Phase 1 Foundation Ready',
+                AppLocalizations.of(context).phaseFoundationReady,
                 style: textTheme.bodyMedium?.copyWith(
                   color: colorScheme.onSurfaceVariant,
                 ),

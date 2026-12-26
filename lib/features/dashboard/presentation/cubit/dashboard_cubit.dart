@@ -16,9 +16,9 @@ class DashboardCubit extends Cubit<DashboardState> {
         status: DashboardStatus.loaded,
         summary: const DashboardSummary(
           topCategories: [
-            CategorySpending(nameKey: 'groceries', amount: 0),
             CategorySpending(nameKey: 'food', amount: 0),
             CategorySpending(nameKey: 'transport', amount: 0),
+            CategorySpending(nameKey: 'shopping', amount: 0),
           ],
         ),
       ),

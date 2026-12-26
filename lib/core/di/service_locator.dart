@@ -1,6 +1,7 @@
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../features/transactions/presentation/cubit/expense_category_cubit.dart';
 import '../../features/dashboard/presentation/cubit/dashboard_cubit.dart';
 import '../../features/onboarding/presentation/cubit/onboarding_cubit.dart';
 import '../localization/locale_cubit.dart';
@@ -33,5 +34,12 @@ Future<void> initServiceLocator() async {
 
   if (!sl.isRegistered<DashboardCubit>()) {
     sl.registerFactory<DashboardCubit>(DashboardCubit.new);
+  }
+
+  if (!sl.isRegistered<ExpenseCategoryCubit>()) {
+    sl.registerLazySingleton<ExpenseCategoryCubit>(
+      ExpenseCategoryCubit.new,
+      dispose: (cubit) => cubit.close(),
+    );
   }
 }

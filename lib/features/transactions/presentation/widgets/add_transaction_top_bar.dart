@@ -8,7 +8,12 @@ import '../../../../core/theme/theme_cubit.dart';
 
 /// Top bar for Add Transaction matching Figma `22:368` (Light) & `22:1182` (Dark).
 class AddTransactionTopBar extends StatelessWidget {
-  const AddTransactionTopBar({super.key});
+  const AddTransactionTopBar({
+    super.key,
+    required this.isExpense,
+  });
+
+  final bool isExpense;
 
   @override
   Widget build(BuildContext context) {
@@ -40,7 +45,7 @@ class AddTransactionTopBar extends StatelessWidget {
         const SizedBox(width: AppConstants.spaceMd),
         Expanded(
           child: Text(
-            l10n.addTransactionTitle,
+            isExpense ? l10n.expenseFormTitle : l10n.incomeFormTitle,
             style: textTheme.titleLarge,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,

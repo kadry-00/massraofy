@@ -1,52 +1,66 @@
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
 
+import '../../domain/entities/transaction_classification.dart';
+import '../../domain/entities/income_source_type.dart';
 import '../../domain/entities/transaction_category_type.dart';
+import '../../domain/entities/transaction_record.dart';
 
 enum AddTransactionStatus { editing, saving, saved, failure }
 
 class AddTransactionState extends Equatable {
   const AddTransactionState({
     this.isExpense = true,
-    this.selectedCategory = TransactionCategoryType.food,
+    this.selectedExpenseCategory = TransactionCategoryType.food,
+    this.selectedIncomeSource = IncomeSourceType.salary,
+    this.customIncomeSourceName = '',
     required this.selectedDate,
-    required this.selectedTime,
     this.status = AddTransactionStatus.editing,
     this.errorMessage,
+    this.savedTransaction,
   });
 
   final bool isExpense;
-  final TransactionCategoryType selectedCategory;
+  final ExpenseClassification selectedExpenseCategory;
+  final IncomeSourceType selectedIncomeSource;
+  final String customIncomeSourceName;
   final DateTime selectedDate;
-  final TimeOfDay selectedTime;
   final AddTransactionStatus status;
   final String? errorMessage;
+  final TransactionRecord? savedTransaction;
 
   AddTransactionState copyWith({
     bool? isExpense,
-    TransactionCategoryType? selectedCategory,
+    ExpenseClassification? selectedExpenseCategory,
+    IncomeSourceType? selectedIncomeSource,
+    String? customIncomeSourceName,
     DateTime? selectedDate,
-    TimeOfDay? selectedTime,
     AddTransactionStatus? status,
     String? errorMessage,
+    TransactionRecord? savedTransaction,
   }) {
     return AddTransactionState(
       isExpense: isExpense ?? this.isExpense,
-      selectedCategory: selectedCategory ?? this.selectedCategory,
+      selectedExpenseCategory:
+          selectedExpenseCategory ?? this.selectedExpenseCategory,
+      selectedIncomeSource: selectedIncomeSource ?? this.selectedIncomeSource,
+      customIncomeSourceName:
+          customIncomeSourceName ?? this.customIncomeSourceName,
       selectedDate: selectedDate ?? this.selectedDate,
-      selectedTime: selectedTime ?? this.selectedTime,
       status: status ?? this.status,
       errorMessage: errorMessage ?? this.errorMessage,
+      savedTransaction: savedTransaction ?? this.savedTransaction,
     );
   }
 
   @override
   List<Object?> get props => [
-        isExpense,
-        selectedCategory,
-        selectedDate,
-        selectedTime,
-        status,
-        errorMessage,
-      ];
+    isExpense,
+    selectedExpenseCategory,
+    selectedIncomeSource,
+    customIncomeSourceName,
+    selectedDate,
+    status,
+    errorMessage,
+    savedTransaction,
+  ];
 }

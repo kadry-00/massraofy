@@ -24,7 +24,7 @@ class DashboardQuickActions extends StatelessWidget {
       children: [
         Expanded(
           child: _QuickActionButton(
-            label: l10n.addExpense,
+            label: l10n.quickRecordExpense,
             icon: Icons.remove_circle_outline_rounded,
             backgroundColor: isDark
                 ? AppColors.expenseContainerDark

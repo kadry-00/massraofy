@@ -27,7 +27,8 @@ class SmartSuggestionsPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final textTheme = context.textTheme;
-    final isEmpty = frequentCategories.isEmpty &&
+    final isEmpty =
+        frequentCategories.isEmpty &&
         rightNowSuggestion == null &&
         frequentItems.isEmpty;
 
@@ -70,11 +71,11 @@ class SmartSuggestionsPage extends StatelessWidget {
                             if (rightNowSuggestion != null) ...[
                               SuggestionsRightNowCard(
                                 item: rightNowSuggestion!,
-                                onQuickAdd: () =>
-                                    Navigator.of(context).pushNamed(
-                                  AppRouter.addTransaction,
-                                  arguments: {'isExpense': true},
-                                ),
+                                onQuickAdd: () => Navigator.of(context)
+                                    .pushNamed(
+                                      AppRouter.addTransaction,
+                                      arguments: {'isExpense': true},
+                                    ),
                               ),
                               const SizedBox(height: AppConstants.space2xl),
                             ],
@@ -87,8 +88,7 @@ class SmartSuggestionsPage extends StatelessWidget {
                               for (final item in frequentItems) ...[
                                 SuggestionsItemCard(
                                   item: item,
-                                  onTap: () =>
-                                      Navigator.of(context).pushNamed(
+                                  onTap: () => Navigator.of(context).pushNamed(
                                     AppRouter.addTransaction,
                                     arguments: {'isExpense': true},
                                   ),

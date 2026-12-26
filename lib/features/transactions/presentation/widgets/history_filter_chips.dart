@@ -19,9 +19,8 @@ class HistoryFilterChips extends StatelessWidget {
     final l10n = context.l10n;
     return switch (filter) {
       HistoryFilter.all => l10n.filterAll,
-      HistoryFilter.expenses => l10n.expenses,
-      HistoryFilter.income => l10n.income,
-      HistoryFilter.groceries => l10n.catGroceries,
+      HistoryFilter.expenses => l10n.filterExpenses,
+      HistoryFilter.income => l10n.filterIncome,
     };
   }
 

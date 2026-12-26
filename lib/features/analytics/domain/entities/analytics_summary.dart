@@ -22,17 +22,17 @@ class CategoryBreakdownItem extends Equatable {
 /// Single bar inside the Spending Trend chart.
 class TrendBarItem extends Equatable {
   const TrendBarItem({
-    required this.label,
+    required this.periodIndex,
     required this.value,
     this.isHighlighted = false,
   });
 
-  final String label;
+  final int periodIndex;
   final double value;
   final bool isHighlighted;
 
   @override
-  List<Object?> get props => [label, value, isHighlighted];
+  List<Object?> get props => [periodIndex, value, isHighlighted];
 }
 
 /// Aggregated analytics model rendered on the Analytics screen.

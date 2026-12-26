@@ -10,10 +10,12 @@ class TransactionAmountCard extends StatelessWidget {
   const TransactionAmountCard({
     super.key,
     required this.controller,
+    required this.label,
     this.validator,
   });
 
   final TextEditingController controller;
+  final String label;
   final String? Function(String?)? validator;
 
   @override
@@ -32,7 +34,7 @@ class TransactionAmountCard extends StatelessWidget {
       child: Column(
         children: [
           Text(
-            l10n.amountWithCurrency(currency),
+            label,
             style: textTheme.labelMedium?.copyWith(
               color: colorScheme.onSurfaceVariant,
             ),

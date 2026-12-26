@@ -25,27 +25,27 @@ class AppLocalizationsAr extends AppLocalizations {
   String get getStarted => 'ابدأ الآن';
 
   @override
-  String get toggleThemeTooltip => 'تبديل المظهر';
+  String get toggleThemeTooltip => 'غيّر شكل التطبيق';
 
   @override
   String get onboardingStep1Badge => 'قهوة • 85 ج.م';
 
   @override
-  String get onboardingStep1Title => 'سجّل مصاريفك في ثوانٍ';
+  String get onboardingStep1Title => 'تابع فلوسك في ثواني';
 
   @override
   String get onboardingStep1Subtitle =>
-      'سجّل مصاريفك اليومية ودخلك المتغير بالجنيه مع اقتراحات ذكية بضغطة واحدة.';
+      'سجّل الفلوس اللي دخلتلك واللي صرفتها، واستخدم اقتراحاتك المعتادة بضغطة واحدة.';
 
   @override
   String get onboardingStep2Badge => 'ملخص شهري';
 
   @override
-  String get onboardingStep2Title => 'افهم أنماط إنفاقك';
+  String get onboardingStep2Title => 'اعرف فلوسك بتروح فين';
 
   @override
   String get onboardingStep2Subtitle =>
-      'تابع رسوم بيانية واضحة، وأعلى الفئات إنفاقاً، وقارن دخلك بمصاريفك.';
+      'شوف ملخصات ورسوم واضحة، واعرف أكتر حاجات صرفت عليها والفرق بين اللي دخللك واللي صرفته.';
 
   @override
   String get onboardingStep3Badge => 'أوفلاين وخاص 100%';
@@ -55,17 +55,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get onboardingStep3Subtitle =>
-      'كل بياناتك محفوظة على جهازك فقط مع تذكير يومي اختياري الساعة 10 مساءً.';
+      'بياناتك بتفضل على جهازك، وممكن نِفكّرك كل يوم الساعة 10 بالليل.';
 
   @override
   String get offlineReady => 'جاهز أوفلاين';
 
   @override
-  String get splashTagline =>
-      'تابع مصاريفك اليومية وأدر رصيدك بالجنيه\nوابقَ دائماً متحكماً في ميزانيتك.';
+  String get splashTagline => 'تابع فلوسك يوم بيوم\nواعرف بتروح فين.';
 
   @override
-  String get loadingLocalVault => 'جاري تحميل بياناتك المحلية...';
+  String get loadingLocalVault => 'بنجهّز بياناتك...';
 
   @override
   String get goodMorning => 'صباح الخير';
@@ -80,57 +79,62 @@ class AppLocalizationsAr extends AppLocalizations {
   String get quickAdd => 'إضافة سريعة';
 
   @override
-  String get availableBalance => 'الرصيد المتاح';
+  String get availableBalance => 'فلوسي دلوقتي';
 
   @override
   String get offline => 'أوفلاين';
 
   @override
-  String get income => 'الدخل';
+  String get income => 'اللي دخللي';
 
   @override
-  String get expenses => 'المصاريف';
+  String get expenses => 'اللي صرفته';
 
   @override
-  String get addExpense => 'إضافة مصروف';
+  String get addExpense => 'سجل اللي صرفته';
 
   @override
-  String get addIncome => 'إضافة دخل';
+  String get addIncome => 'ضيف فلوس';
 
   @override
-  String get monthlySpendingProgress => 'تقدم الإنفاق الشهري';
+  String get quickRecordExpense => 'سجل مصروف';
+
+  @override
+  String get monthlySpendingProgress => 'ملخص الشهر';
+
+  @override
+  String get monthlyBudget => 'محدد تصرف كام';
 
   @override
   String spentOfBudget(String spent, String budget) {
-    return '$spent من $budget';
+    return 'صرفت $spent من $budget';
   }
 
   @override
   String amountLeft(String amount) {
-    return 'متبقي $amount';
+    return 'فاضل معاك $amount';
   }
 
   @override
-  String get recentTransactions => 'أحدث المعاملات';
+  String get recentTransactions => 'آخر حركات فلوسك';
 
   @override
-  String get seeAll => 'عرض الكل';
+  String get seeAll => 'شوف الكل';
 
   @override
-  String get noTransactionsYet => 'لا توجد معاملات بعد';
+  String get noTransactionsYet => 'لسه مفيش حركات فلوس';
 
   @override
-  String get noTransactionsSubtitle =>
-      'اضغط على إضافة مصروف أو دخل لبدء تتبع ميزانيتك.';
+  String get noTransactionsSubtitle => 'ضيف فلوس أو سجّل أول مصروف عشان تبدأ.';
 
   @override
   String get navHome => 'الرئيسية';
 
   @override
-  String get navHistory => 'السجل';
+  String get navHistory => 'الحركات';
 
   @override
-  String get navAnalytics => 'التحليلات';
+  String get navAnalytics => 'تحليل فلوسي';
 
   @override
   String get navSettings => 'الإعدادات';
@@ -139,10 +143,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get currencyEgp => 'ج.م';
 
   @override
-  String get catGroceries => 'بقالة';
-
-  @override
-  String get catFood => 'طعام';
+  String get catFood => 'أكل وشرب';
 
   @override
   String get catTransport => 'مواصلات';
@@ -157,106 +158,222 @@ class AppLocalizationsAr extends AppLocalizations {
   String get catShopping => 'تسوق';
 
   @override
-  String get catSalary => 'راتب';
+  String get catRent => 'إيجار';
 
   @override
-  String get catFreelance => 'عمل حر';
+  String get catEducation => 'تعليم';
 
   @override
-  String get addTransactionTitle => 'إضافة معاملة';
+  String get catEntertainment => 'ترفيه';
+
+  @override
+  String get catSubscriptions => 'اشتراكات';
+
+  @override
+  String get catPersonal => 'مصاريف شخصية';
+
+  @override
+  String get catOther => 'حاجات تانية';
+
+  @override
+  String get incomeSourceSalary => 'مرتب';
+
+  @override
+  String get incomeSourceExtraWork => 'شغل إضافي';
+
+  @override
+  String get incomeSourceFreelance => 'شغل Freelance';
+
+  @override
+  String get incomeSourceGift => 'هدية';
+
+  @override
+  String get incomeSourceTransfer => 'تحويل من حد';
+
+  @override
+  String get incomeSourceSale => 'بيع حاجة';
+
+  @override
+  String get incomeSourceOther => 'مصدر تاني';
+
+  @override
+  String get incomeFormTitle => 'ضيف فلوس';
+
+  @override
+  String get expenseFormTitle => 'سجل اللي صرفته';
+
+  @override
+  String get incomeAmountQuestion => 'معاك كام فلوس؟';
+
+  @override
+  String get expenseAmountQuestion => 'صرفت كام؟';
+
+  @override
+  String get incomeSourceQuestion => 'الفلوس دي جتلك منين؟';
+
+  @override
+  String get expenseCategoryQuestion => 'صرفت على إيه؟';
+
+  @override
+  String get expenseDescriptionQuestion => 'صرفت الفلوس على إيه بالظبط؟';
+
+  @override
+  String get expenseDescriptionHint => 'اكتب صرفت على إيه...';
+
+  @override
+  String get expenseDescriptionRequired => 'اكتب صرفت على إيه الأول.';
+
+  @override
+  String get customCategoryQuestion => 'إيه نوع المصروف ده؟';
+
+  @override
+  String get customCategoryHint => 'اكتب اسم التصنيف الجديد...';
+
+  @override
+  String get customCategoryNameRequired => 'اكتب اسم التصنيف الأول.';
+
+  @override
+  String get customCategoryMustBeAdded => 'ضيف التصنيف الجديد الأول.';
+
+  @override
+  String get addCustomCategory => 'إضافة تصنيف جديد';
+
+  @override
+  String get manageCustomCategories => 'إدارة التصنيفات';
+
+  @override
+  String get customCategoryAlreadyExists => 'التصنيف موجود بالفعل.';
+
+  @override
+  String get customCategoryAdded => 'تم إضافة التصنيف.';
+
+  @override
+  String get customCategoryRenamed => 'تم تعديل التصنيف.';
+
+  @override
+  String get customCategoryDeleted => 'تم حذف التصنيف.';
+
+  @override
+  String get customCategoryNotFound => 'التصنيف ده مش موجود.';
+
+  @override
+  String get noCustomCategories => 'لسه مفيش تصنيفات مضافة.';
+
+  @override
+  String get renameCategory => 'عدّل اسم التصنيف';
+
+  @override
+  String get deleteCustomCategoryTitle => 'تمسح التصنيف ده؟';
+
+  @override
+  String get deleteCustomCategoryMessage => 'متأكد إنك عايز تمسح التصنيف ده؟';
+
+  @override
+  String get customIncomeSourceQuestion => 'إيه مصدر الفلوس ده؟';
+
+  @override
+  String get customIncomeSourceHint => 'اكتب مصدر الفلوس...';
+
+  @override
+  String get customIncomeSourceRequired => 'اكتب مصدر الفلوس الأول.';
+
+  @override
+  String get done => 'تم';
+
+  @override
+  String get save => 'احفظ';
 
   @override
   String get expense => 'مصروف';
 
   @override
-  String amountWithCurrency(String currency) {
-    return 'المبلغ ($currency)';
-  }
-
-  @override
   String get frequentSuggestions => 'اقتراحات متكررة';
 
   @override
-  String get viewAll => 'عرض الكل';
-
-  @override
-  String get category => 'الفئة';
-
-  @override
-  String get itemName => 'اسم البند';
-
-  @override
-  String get itemNameHint => 'مثال: قهوة سيلانترو';
+  String get viewAll => 'شوف الكل';
 
   @override
   String get date => 'التاريخ';
 
   @override
-  String get time => 'الوقت';
+  String get notesOptional => 'ملاحظة (اختياري)';
 
   @override
-  String get notesOptional => 'ملاحظات (اختياري)';
+  String get notesHint => 'اكتب أي تفاصيل تحب تفتكرها...';
 
   @override
-  String get notesHint => 'أضف ملاحظة قصيرة...';
+  String get invalidAmount => 'اكتب مبلغ أكبر من صفر.';
 
   @override
-  String get saveTransaction => 'حفظ المعاملة';
+  String get incomeSaved => 'تمام! الفلوس اتضافت لفلوسك.';
 
   @override
-  String get invalidAmount => 'يرجى إدخال مبلغ صحيح أكبر من صفر';
+  String get expenseSaved => 'تمام! سجلنا اللي صرفته.';
 
   @override
-  String get itemNameRequired => 'يرجى إدخال اسم البند';
+  String get saveIncome => 'ضيف الفلوس';
 
   @override
-  String get transactionSaved => 'تمت إضافة المعاملة بنجاح';
+  String get saveExpense => 'سجل المصروف';
 
   @override
-  String get historyTitle => 'السجل';
+  String get historyTitle => 'كل حركات فلوسي';
 
   @override
-  String get searchTransactionsHint => 'ابحث عن قهوة، أوبر، راتب...';
+  String get searchTransactionsHint => 'دور على حاجة...';
 
   @override
-  String get filterAll => 'الكل';
+  String get filterAll => 'كل الحركات';
 
   @override
-  String get deleteTransactionTitle => 'حذف المعاملة';
+  String get filterIncome => 'فلوس دخلتلي';
 
   @override
-  String get deleteTransactionMessage =>
-      'هل أنت متأكد من حذف هذه المعاملة؟ لا يمكن التراجع عن ذلك.';
+  String get filterExpenses => 'فلوس صرفتها';
 
   @override
-  String get delete => 'حذف';
+  String get deleteTransactionTitle => 'تمسح الحركة دي؟';
+
+  @override
+  String get deleteTransactionMessage => 'متأكد إنك عايز تمسح الحركة دي؟';
+
+  @override
+  String get delete => 'امسح';
+
+  @override
+  String get edit => 'عدّل';
 
   @override
   String get cancel => 'إلغاء';
 
   @override
-  String get transactionDeleted => 'تم حذف المعاملة بنجاح';
+  String get transactionDeleted => 'الحركة اتمسحت.';
 
   @override
-  String get noMatchingTransactions => 'لا توجد نتائج مطابقة';
+  String get noMatchingTransactions => 'ملقيناش حركات مطابقة';
 
   @override
-  String get noMatchingSubtitle => 'جرّب كلمة بحث أخرى أو امسح الفلتر النشط.';
+  String get noMatchingSubtitle => 'جرّب كلمة بحث تانية أو غيّر الفلتر.';
 
   @override
-  String get analyticsTitle => 'التحليلات';
+  String get analyticsTitle => 'فلوسي راحت فين؟';
 
   @override
-  String get monthlySpending => 'الإنفاق الشهري';
+  String get monthlySpending => 'اللي صرفته الشهر ده';
 
   @override
-  String get monthlyExpenseBreakdown => 'توزيع المصاريف الشهرية';
+  String get monthlyExpenseBreakdown => 'صرفت فلوسك على إيه؟';
 
   @override
   String get total => 'الإجمالي';
 
   @override
-  String get spendingTrend => 'اتجاه الإنفاق';
+  String get spendingTrend => 'اتجاه صرفك';
+
+  @override
+  String monthlyComparisonLabel(String change) {
+    return 'عن الشهر اللي فات: $change';
+  }
 
   @override
   String get weekly => 'أسبوعي';
@@ -265,26 +382,25 @@ class AppLocalizationsAr extends AppLocalizations {
   String get monthly => 'شهري';
 
   @override
-  String get highestSpendingCategories => 'أعلى الفئات إنفاقاً';
+  String get highestSpendingCategories => 'أكتر حاجات صرفت عليها';
 
   @override
-  String get smartSavingTip => 'نصيحة ذكية للتوفير';
+  String get smartSavingTip => 'نصيحة تساعدك توفّر';
 
   @override
-  String get noAnalyticsYet =>
-      'أضف معاملات لعرض رسومك البيانية ونصائح التوفير.';
+  String get noAnalyticsYet => 'سجّل شوية حركات عشان نعرضلك ملخص صرفك.';
 
   @override
-  String get smartSuggestionsTitle => 'اقتراحات ذكية';
+  String get smartSuggestionsTitle => 'اقتراحات ليك';
 
   @override
-  String get mostUsedCategories => 'أكثر الفئات استخداماً';
+  String get mostUsedCategories => 'أكتر فئات بتصرف عليها';
 
   @override
-  String get suggestedForRightNow => 'مقترح لك الآن';
+  String get suggestedForRightNow => 'جرّب الحركة دي تاني';
 
   @override
-  String get frequentlyPurchasedItems => 'البنود المتكررة';
+  String get frequentlyPurchasedItems => 'حاجات بتصرف عليها كتير';
 
   @override
   String timesUsed(int count) {
@@ -292,39 +408,42 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get usuallyLoggedAroundNow => 'تسجّله عادةً في هذا الوقت';
+  String get usuallyLoggedAroundNow => 'غالبًا بتصرف على الحاجة دي.';
 
   @override
-  String get noSuggestionsYet => 'لا توجد اقتراحات بعد';
+  String get reusePreviousTransaction => 'استخدم نفس الحركة تاني';
+
+  @override
+  String get noSuggestionsYet => 'لسه مفيش اقتراحات';
 
   @override
   String get noSuggestionsSubtitle =>
-      'سجّل بعض المصاريف وسيتعلم مصروفي بنودك المتكررة محلياً.';
+      'لسه محتاجين شوية حركات عشان نعرف نقترح عليك.';
 
   @override
   String get settingsTitle => 'الإعدادات';
 
   @override
-  String get offlinePrivateTitle => 'أوفلاين وخاص 100%';
+  String get offlinePrivateTitle => 'بياناتك على جهازك بس';
 
   @override
   String get offlinePrivateSubtitle =>
-      'كل بياناتك المالية محفوظة محلياً على جهازك فقط. لا يلزم حساب.';
+      'بياناتك المالية محفوظة على جهازك. مش محتاج تعمل حساب.';
 
   @override
-  String get preferences => 'التفضيلات';
+  String get preferences => 'إعداداتك';
 
   @override
-  String get darkMode => 'الوضع الداكن';
+  String get theme => 'شكل التطبيق';
 
   @override
-  String get darkModeSubtitle => 'التبديل بين الوضع الفاتح والداكن';
+  String get darkModeSubtitle => 'بدّل بين الفاتح والداكن';
 
   @override
-  String get language => 'اللغة';
+  String get language => 'لغة التطبيق';
 
   @override
-  String get languageSubtitle => 'الإنجليزية (LTR) / العربية (RTL)';
+  String get languageSubtitle => 'اختار عربي أو English';
 
   @override
   String get languageEnglish => 'English';
@@ -336,23 +455,23 @@ class AppLocalizationsAr extends AppLocalizations {
   String get currency => 'العملة';
 
   @override
-  String get currencySubtitle => 'الجنيه المصري (الافتراضي)';
+  String get currencySubtitle => 'الجنيه المصري';
 
   @override
   String get notifications => 'الإشعارات';
 
   @override
-  String get dailyReminder => 'التذكير اليومي';
+  String get dailyReminder => 'فكّرك تسجل مصاريفك';
 
   @override
-  String get dailyReminderSubtitle => 'مفعّل • يومياً الساعة 10:00 مساءً';
+  String get dailyReminderSubtitle => 'تنبيه يومي على جهازك';
 
   @override
-  String get backupAndRestore => 'النسخ الاحتياطي والاستعادة';
+  String get backupAndRestore => 'نسخة احتياطية';
 
   @override
   String get backupDescription =>
-      'صدّر نسخة احتياطية محلية إلى هاتفك أو استعد من نسخة سابقة.';
+      'اعمل نسخة احتياطية لبيانات فلوسك أو استرجع نسخة قديمة.';
 
   @override
   String get backup => 'نسخ احتياطي';
@@ -361,21 +480,28 @@ class AppLocalizationsAr extends AppLocalizations {
   String get restore => 'استعادة';
 
   @override
-  String get backupComingSoon =>
-      'سيتم ربط النسخ الاحتياطي المحلي في مرحلة قاعدة البيانات.';
+  String get backupComingSoon => 'النسخ الاحتياطي هيبقى متاح بعدين.';
 
   @override
   String get localAndroidNotification => 'إشعار محلي على أندرويد';
 
   @override
-  String get reminderTime => 'وقت التذكير';
+  String get reminderTime => 'تحب أفكرك الساعة كام؟';
 
   @override
   String get notificationPreview => 'معاينة الإشعار';
 
   @override
-  String get reminderNotificationBody => 'متنساش تسجل مصاريفك النهارده!';
+  String get reminderNotificationBody => 'متنساش تسجل اللي صرفته النهارده!';
 
   @override
-  String get openAddExpense => 'فتح إضافة مصروف';
+  String get openAddExpense => 'افتح تسجيل المصروف';
+
+  @override
+  String weekOfMonth(int week) {
+    return 'الأسبوع $week';
+  }
+
+  @override
+  String get phaseFoundationReady => 'النسخة الأساسية جاهزة.';
 }

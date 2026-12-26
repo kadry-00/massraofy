@@ -18,6 +18,35 @@ class DashboardTransactionTile extends StatelessWidget {
   final DashboardTransactionItem item;
   final VoidCallback? onTap;
 
+  String _classificationLabel(BuildContext context) {
+    final l10n = context.l10n;
+    if (item.isIncome) {
+      return switch (item.category) {
+        'salary' => l10n.incomeSourceSalary,
+        'extraWork' => l10n.incomeSourceExtraWork,
+        'freelance' => l10n.incomeSourceFreelance,
+        'gift' => l10n.incomeSourceGift,
+        'transfer' => l10n.incomeSourceTransfer,
+        'sale' => l10n.incomeSourceSale,
+        _ => l10n.incomeSourceOther,
+      };
+    }
+
+    return switch (item.category) {
+      'food' => l10n.catFood,
+      'transport' => l10n.catTransport,
+      'shopping' => l10n.catShopping,
+      'bills' => l10n.catBills,
+      'rent' => l10n.catRent,
+      'education' => l10n.catEducation,
+      'health' => l10n.catHealth,
+      'entertainment' => l10n.catEntertainment,
+      'subscriptions' => l10n.catSubscriptions,
+      'personal' => l10n.catPersonal,
+      _ => l10n.catOther,
+    };
+  }
+
   @override
   Widget build(BuildContext context) {
     final isDark = context.isDarkMode;
@@ -75,7 +104,7 @@ class DashboardTransactionTile extends StatelessWidget {
                 ),
                 const SizedBox(height: 2),
                 Text(
-                  '${item.category} • ${item.subtitleTime}',
+                  '${_classificationLabel(context)} • ${item.subtitleTime}',
                   style: textTheme.bodySmall?.copyWith(
                     color: colorScheme.onSurfaceVariant,
                   ),

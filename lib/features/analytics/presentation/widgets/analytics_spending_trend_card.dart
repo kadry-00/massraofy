@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 
 import '../../../../core/constants/app_constants.dart';
 import '../../../../core/extensions/context_extensions.dart';
@@ -19,6 +20,17 @@ class AnalyticsSpendingTrendCard extends StatelessWidget {
   final TrendPeriod selectedPeriod;
   final List<TrendBarItem> bars;
   final ValueChanged<TrendPeriod> onPeriodChanged;
+
+  String _barLabel(BuildContext context, int periodIndex) {
+    if (selectedPeriod == TrendPeriod.monthly) {
+      return context.l10n.weekOfMonth(periodIndex);
+    }
+
+    final locale = Localizations.localeOf(context).languageCode;
+    final monday = DateTime(2024, 1, 1);
+    return DateFormat.E(locale)
+        .format(monday.add(Duration(days: periodIndex - 1)));
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -105,7 +117,7 @@ class AnalyticsSpendingTrendCard extends StatelessWidget {
                           ),
                           const SizedBox(height: AppConstants.spaceSm),
                           Text(
-                            bar.label,
+                            _barLabel(context, bar.periodIndex),
                             style: textTheme.labelSmall?.copyWith(
                               color: bar.isHighlighted
                                   ? colorScheme.primary

@@ -83,5 +83,13 @@
   "monthly": "شهري",
   "highestSpendingCategories": "أعلى الفئات إنفاقاً",
   "smartSavingTip": "نصيحة ذكية للتوفير",
-  "noAnalyticsYet": "أضف معاملات لعرض رسومك البيانية ونصائح التوفير."
+  "noAnalyticsYet": "أضف معاملات لعرض رسومك البيانية ونصائح التوفير.",
+  "smartSuggestionsTitle": "اقتراحات ذكية",
+  "mostUsedCategories": "أكثر الفئات استخداماً",
+  "suggestedForRightNow": "مقترح لك الآن",
+  "frequentlyPurchasedItems": "البنود المتكررة",
+  "timesUsed": "{count} مرات",
+  "usuallyLoggedAroundNow": "تسجّله عادةً في هذا الوقت",
+  "noSuggestionsYet": "لا توجد اقتراحات بعد",
+  "noSuggestionsSubtitle": "سجّل بعض المصاريف وسيتعلم مصروفي بنودك المتكررة محلياً."
 }

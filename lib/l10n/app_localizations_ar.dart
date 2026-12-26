@@ -273,4 +273,31 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get noAnalyticsYet =>
       'أضف معاملات لعرض رسومك البيانية ونصائح التوفير.';
+
+  @override
+  String get smartSuggestionsTitle => 'اقتراحات ذكية';
+
+  @override
+  String get mostUsedCategories => 'أكثر الفئات استخداماً';
+
+  @override
+  String get suggestedForRightNow => 'مقترح لك الآن';
+
+  @override
+  String get frequentlyPurchasedItems => 'البنود المتكررة';
+
+  @override
+  String timesUsed(int count) {
+    return '$count مرات';
+  }
+
+  @override
+  String get usuallyLoggedAroundNow => 'تسجّله عادةً في هذا الوقت';
+
+  @override
+  String get noSuggestionsYet => 'لا توجد اقتراحات بعد';
+
+  @override
+  String get noSuggestionsSubtitle =>
+      'سجّل بعض المصاريف وسيتعلم مصروفي بنودك المتكررة محلياً.';
 }

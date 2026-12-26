@@ -274,4 +274,31 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get noAnalyticsYet =>
       'Add transactions to unlock your spending charts and saving tips.';
+
+  @override
+  String get smartSuggestionsTitle => 'Smart Suggestions';
+
+  @override
+  String get mostUsedCategories => 'Most Used Categories';
+
+  @override
+  String get suggestedForRightNow => 'Suggested for Right Now';
+
+  @override
+  String get frequentlyPurchasedItems => 'Frequently Purchased Items';
+
+  @override
+  String timesUsed(int count) {
+    return '$count times';
+  }
+
+  @override
+  String get usuallyLoggedAroundNow => 'Usually logged around this time';
+
+  @override
+  String get noSuggestionsYet => 'No suggestions yet';
+
+  @override
+  String get noSuggestionsSubtitle =>
+      'Record a few expenses and Masroofy will learn your frequent items locally.';
 }
